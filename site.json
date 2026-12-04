@@ -1,0 +1,2929 @@
+{
+ "lab": {
+  "name": "Geotechnical Earthquake and GeoHazards Lab",
+  "short": "GEHL",
+  "nameKo": "지반지진 및 재해 연구실",
+  "tagline": "We make the world safer",
+  "intro": "Geotechnical Earthquake and GeoHazards Lab (GEHL) studies geotechnical earthquake engineering and geohazards to evaluate and predict the impact of earthquakes on infrastructure and urban areas. Our goal is to contribute to the development of more resilient urban systems against natural disasters. We combine geotechnical centrifuge modeling, numerical simulation, analytical methods, probabilistic approaches, and earthquake case histories to evaluate what has happened, predict what could happen, and design urban systems that stay resilient through natural disasters.",
+  "department": "Department of Civil and Environmental Engineering, Korea Advanced Institute of Science and Technology (KAIST)",
+  "university": "",
+  "address": "291 Daehak-ro, Yuseong-gu, Daejeon 34141, Republic of Korea",
+  "email": "kilwanko at kaist.ac.kr",
+  "meetings": "Meetings are available by appointment only.",
+  "center": "",
+  "mapUrl": "https://maps.google.com/?q=36.365769,127.362463",
+  "legacyUrl": "https://sites.google.com/view/gehl-kaist/home",
+  "homeNewsCount": 3,
+  "pillars": [
+   {
+    "icon": "ssi",
+    "title": "Soil-foundation-structure interaction",
+    "text": "",
+    "image": "img/study/ssi.jpg"
+   },
+   {
+    "icon": "liq",
+    "title": "Soil liquefaction",
+    "text": "",
+    "image": "img/study/liq.jpg"
+   },
+   {
+    "icon": "site",
+    "title": "Source, path, and site effects",
+    "text": "",
+    "image": "img/study/site.png"
+   },
+   {
+    "icon": "dam",
+    "title": "Dams and levees on faults",
+    "text": "",
+    "image": "img/study/dam.jpg"
+   }
+  ],
+  "methods": [
+   "Physical modeling",
+   "Numerical simulation",
+   "Analytical modeling",
+   "Site characterization",
+   "Probabilistic approaches",
+   "Earthquake case-history analysis"
+  ],
+  "founded": "Lab founded in 2025",
+  "banners": {
+   "home": "/_blob/1fbb799670b14cc64eb95d79283cd4d6",
+   "research": "/_blob/97bdf79a6e8c7280631d9b8a8942ecab",
+   "people": "/_blob/783f913655b88ac957f83e522d98c8b3",
+   "publications": "/_blob/5c7fb7c311c633b4f2699d0b24436726",
+   "teaching": "/_blob/9775045ef1b653015cea490db31ec403",
+   "news": "/_blob/7a706d87aab23214009b74cff9deb207",
+   "join": "/_blob/54460bc6eaa71e4eb29b97ce5a9eb59a",
+   "blossoms": ""
+  },
+  "copyright": "© Copyright 2025. Geotechnical Earthquake and Geohazards Lab All Rights Reserved."
+ },
+ "research": {
+  "core": {
+   "eyebrow": "GEHL's vision and methods",
+   "title": "A reliable, realistic, and interactive seismic risk map",
+   "paragraphs": [
+    "GEHL's vision is a seismic risk map that is reliable, realistic, and interactive: one that engineers, planners, and the public can trust and use. Every project in the lab is a step toward it, and every project follows one chain: characterize the input motion, identify the soil-foundation-structure system, and predict its output. The same framework is being extended from earthquakes to other natural hazards.",
+    "Reaching that map takes methods at every scale, from the laboratory to the city. Laboratory and centrifuge tests expose the micro-mechanics of soil at the particle scale; centrifuge and numerical modeling capture the response of single and multiple structures as one system; and site characterization, from shear-wave velocity profiles to earthquake case histories, builds the liquefaction hazard and ground-motion models behind the map. Experimental, numerical, and analytical results are checked against recorded earthquakes from databases such as DesignSafe, KiK-net, and CESMD, and probabilistic methods carry the uncertainty through to the final risk estimate."
+   ],
+   "framework": [
+    {
+     "k": "Input",
+     "t": "Input motion",
+     "s": "Ground-motion characterization, seismic source modeling"
+    },
+    {
+     "k": "System",
+     "t": "System identification",
+     "s": "Soil, foundation, and structure systems: centrifuge tests, element tests, numerical simulations, subsurface modeling, and site characterization"
+    },
+    {
+     "k": "Output",
+     "t": "Output prediction",
+     "s": "System's engineering demand parameters: settlement, rotation, pore pressure, cracking, and erosion, with their uncertainty"
+    }
+   ],
+   "chips": [
+    "Laboratory tests",
+    "Physical Modeling",
+    "Numerical modeling",
+    "Site characterization",
+    "Earthquake case histories",
+    "Probabilistic approaches"
+   ],
+   "figure": "/_blob/bbdba09a409c586307bc63f00e94d11b",
+   "figureCaption": ""
+  },
+  "areas": [
+   {
+    "id": "ssi",
+    "eyebrow": "Research area 1 | Soil-structure interaction",
+    "title": "Dynamic Soil-Foundation-Structure Interaction",
+    "paragraphs": [
+     "Seismic design usually treats the structure and the ground separately. We measure how they move together, so that the interaction can be used in design rather than ignored. Dynamic centrifuge tests on shallow foundations, rocking foundations, and disconnected piled rafts give the data; analytical models that couple horizontal structural response with foundation rocking and swaying turn the data into predictions."
+    ],
+    "topics": [
+     "Soil-structure Interaction",
+     "Structure-soil-structue Interaction",
+     "Rocking foundation",
+     "Disconnected-piled raft"
+    ],
+    "pubs": [
+     "j06",
+     "j05",
+     "j01"
+    ],
+    "slides": "https://docs.google.com/presentation/d/1yNp8XUofbD9MQDlulWsTB0s0AGLb9GcsaP6zVIXp8k8/present",
+    "figure": "/_blob/1faeff9dbdd6fe27564b8383fe54a343",
+    "figureCaption": ""
+   },
+   {
+    "id": "liquefaction",
+    "eyebrow": "Research area 2 | Soil liquefaction",
+    "title": "Energy-Based Soil Liquefaction Assessment",
+    "paragraphs": [
+     "We use the energy dissipated in the soil, rather than cyclic stress alone, to estimate the buildup of excess pore pressure. This makes it possible to evaluate liquefaction without pore-water-pressure transducers, to read the timing of liquefaction directly from recorded ground motions through the spectral energy ratio, and to treat dissipated energy as an index of liquefiability.\nOngoing work builds a multi-scale framework for integrated cyclic loadings and a probabilistic liquefaction hazard assessment."
+    ],
+    "topics": [
+     "Energy-based triggering evaluation",
+     "Probabilistic liquefaction hazard assessment"
+    ],
+    "pubs": [
+     "j27",
+     "j26",
+     "j24"
+    ],
+    "slides": "https://docs.google.com/presentation/d/1tBZnB6CfA8d3flq5uuUR5S-cezs4bpbV5-j-MyKKN0o/present",
+    "figure": "img/study/liq.jpg",
+    "figureCaption": ""
+   },
+   {
+    "id": "site",
+    "eyebrow": "Research area 3 | Source, Path, and Site Effects",
+    "title": "Seismic Site Response Analysis, Ground Motion Modeling, and Topographic Effects",
+    "paragraphs": [
+     "The motion that reaches a foundation depends on the source, the path, and the site. We work on seismic source and fault modeling, ground-motion characterization for Korean and global conditions, and one- and two-dimensional site response analysis, including the amplification caused by topography."
+    ],
+    "topics": [
+     "2D site response analysis",
+     "Topographic effects on site amplification",
+     "Ground-motion modeling",
+     "Seismic fault modeling"
+    ],
+    "pubs": [
+     "j13",
+     "c13"
+    ],
+    "slides": "https://docs.google.com/presentation/d/1Nd1fRJdZ5oY7-BMlvSkOC53q-OoW4wCiBwLiTe_bX58/present",
+    "figure": "img/study/site.png",
+    "figureCaption": ""
+   },
+   {
+    "id": "dams",
+    "eyebrow": "Research area 4 | Dams and levees",
+    "title": "Cracking and Concentrated Leak Erosion due to Fault Rupture",
+    "paragraphs": [
+     "Many embankment dams sit on or near active faults. A vertical offset in the foundation can crack the crest, and water flowing through that crack can erode the core. We estimate crack dimensions from the offset and judge the erosion potential from the erodibility and swelling of the core material."
+    ],
+    "topics": [
+     "Crack propagation mechanism",
+     "Concentrated leak erosion",
+     "Scaling of flow through transverse cracks"
+    ],
+    "pubs": [
+     "j28",
+     "c21",
+     "c18"
+    ],
+    "slides": "https://docs.google.com/presentation/d/1Az3RoOnAzCwC1fUZnlZ8BvYsp5IbqOI-Z43-JngRcxE/present",
+    "figure": "/_blob/3e018b2988f06cca8bf1bc0a1c9b4879",
+    "figureCaption": ""
+   }
+  ],
+  "interests": [
+   "Geotechnical earthquake engineering",
+   "Seismic source characterization and fault modeling",
+   "Dynamic soil-structure interaction (SSI) and structure-soil-structure interaction (SSSI)",
+   "Soil liquefaction during earthquakes",
+   "2D seismic site response analysis",
+   "Fault-rupture-induced cracking and crack propagation in earthen dams and levees",
+   "Physical modeling in geotechnics: centrifuge modeling and scaling laws",
+   "Numerical modeling of soil-structure systems",
+   "Probabilistic approaches and uncertainty quantification"
+  ]
+ },
+ "projects": [
+  {
+   "id": "prj1",
+   "short": "InnoCORE – SMR disaster prevention platform",
+   "title": "Development of an AX-based Intelligent Disaster Prevention Platform for Ultra-Safe SMR Construction Against Extreme External Hazards (InnoCORE)",
+   "sponsor": "Ministry of Science and ICT",
+   "period": "2026.07 – present",
+   "role": "Participating researcher",
+   "status": "ongoing"
+  },
+  {
+   "id": "prj2",
+   "short": "InnoCORE – T-RAX railway",
+   "title": "Transformative Railway with AX Research Center (T-RAX, InnoCORE)",
+   "sponsor": "Ministry of Science and ICT",
+   "period": "2026.05 – present",
+   "role": "Participating researcher",
+   "status": "ongoing"
+  },
+  {
+   "id": "prj3",
+   "short": "Energy-based liquefaction framework (NRF)",
+   "title": "Multi-Scale Framework for Energy-Based Soil Liquefaction Assessment under Integrated Analysis of Cyclic Loadings (Outstanding Young Scientist Grants)",
+   "sponsor": "National Research Foundation of Korea",
+   "period": "2026.03 – present",
+   "role": "PI",
+   "status": "ongoing"
+  },
+  {
+   "id": "prj4",
+   "short": "Topographic effects on site amplification (KIGAM)",
+   "title": "Characterization and Validation of the Impact of Topographic Effect Parameters on Site Amplification using Dynamic Centrifuge Tests (Sponsored Research)",
+   "sponsor": "Korea Institute of Geoscience and Mineral Resources",
+   "period": "2026.03 – present",
+   "role": "PI",
+   "status": "ongoing"
+  },
+  {
+   "id": "prj5",
+   "short": "Pohang liquefaction hazard (URP)",
+   "title": "Probabilistic Liquefaction Hazard Assessment for Pohang Region under Future Earthquake Scenarios (URP)",
+   "sponsor": "KAIST",
+   "period": "2026.01 – present",
+   "role": "PI",
+   "status": "ongoing"
+  },
+  {
+   "id": "prj6",
+   "short": "Depth reduction factor for liquefiable layers (KAIST)",
+   "title": "Development of Depth Reduction Factor for Intensity Measures in Liquefiable Soil Layers using Nonlinear Analysis (Startup Funding)",
+   "sponsor": "KAIST",
+   "period": "2025.03 – present",
+   "role": "PI",
+   "status": "ongoing"
+  },
+  {
+   "id": "prj7",
+   "short": "Soil-pile-structure interaction of modular buildings (LH)",
+   "title": "Dynamic Soil-Pile-Structure Interaction of Standard and Lightweight Modular Buildings under Earthquakes (Sponsored Research)",
+   "sponsor": "Land and Housing Research Institute (LH)",
+   "period": "2026.03 – 2026.07",
+   "role": "PI",
+   "status": "completed"
+  }
+ ],
+ "people": [
+  {
+   "id": "kilwanko",
+   "name": "Kil-Wan Ko",
+   "degree": "Ph.D.",
+   "group": "pi",
+   "role": "Assistant Professor",
+   "since": "Spring 2025",
+   "affiliation": "",
+   "email": "kilwanko at kaist.ac.kr",
+   "interests": [
+    "Geotechnical earthquake engineering",
+    "Soil dynamics",
+    "Physical modeling in geotechnics"
+   ],
+   "education": [
+    "Ph.D., Civil and Environmental Engineering, KAIST, 2020",
+    "M.S., Civil and Environmental Engineering, KAIST, 2017",
+    "B.S., Civil and Environmental Engineering, KAIST, 2015"
+   ],
+   "appointments": [
+    "Assistant Professor, Civil and Environmental Engineering, KAIST, 2025 – present",
+    "Associate Director, KOCED Centrifuge Testing Center at KAIST, 2025 – present",
+    "Postdoctoral Scholar, Civil and Environmental Engineering, UC Davis, 2023 – 2025",
+    "Postdoctoral Scholar, Civil and Environmental Engineering, USC, 2022 – 2023",
+    "Visiting Scholar, Civil and Environmental Engineering, UC Berkeley, 2021 – 2023",
+    "Postdoctoral Scholar, Civil and Environmental Engineering, KAIST, 2020 – 2021"
+   ],
+   "aliases": [
+    "Ko, K. W."
+   ],
+   "links": {
+    "Google Scholar": "https://scholar.google.co.kr/citations?hl=en&user=ARuDnCkAAAAJ",
+    "LinkedIn": "https://www.linkedin.com/in/kil-wan-ko-16b12118b/",
+    "CV": "https://drive.google.com/file/d/1-ZvNFNtC99PRniLY1OGvZ0zt14iGRTaB/view?usp=sharing"
+   },
+   "photo": "/_blob/ed68f092693d577c79ff817578922110",
+   "photo2": "/_blob/42ba3a9f0debc5225d9156a914bb1799",
+   "status": "current",
+   "face": {
+    "cx": 0.5493,
+    "cy": 0.4287,
+    "h": 0.0674,
+    "ar": 1.3333,
+    "nh": 1800,
+    "src": "/_blob/ed68f092693d577c79ff817578922110"
+   },
+   "bio": "Kil-Wan Ko studies geotechnical earthquake engineering and geohazards: dynamic soil-foundation-structure interaction, soil liquefaction, seismic site response analysis, seismic source modeling, ground motion modeling, and the cracking and erosion of levees and dams caused by surface fault rupture. Before joining KAIST in 2025 he worked as a postdoctoral researcher at UC Davis, USC, and UC Berkeley.",
+   "awards": [
+    "Teaching Excellence Award, Department of Civil and Environmental Engineering, KAIST, 2026",
+    "Young Researcher Award, Korean Society of Civil Engineers (KSCE), 2025",
+    "Editor's Choice Paper, Journal of Geotechnical and Geoenvironmental Engineering, ASCE, 2025",
+    "Bright Spark Lecture Award, ISSMGE, 2022",
+    "Top Cited Article, Wind Energy, 2022",
+    "Presidential Science Scholarship in Mathematics, Korea Student Aid Foundation, 2010"
+   ],
+   "service": [
+    "Associate Editor, International Journal of Physical Modelling in Geotechnics, 2026 – present",
+    "Editorial Board Member, Geomechanics and Engineering, 2026 – present",
+    "Nation-nominated Member (Republic of Korea), ISSMGE Future Leaders Committee, 2026 – present",
+    "Member, ISSMGE TC104 Physical Modelling in Geotechnics, 2026 – present",
+    "Member, ISSMGE TC203 Earthquake Geotechnical Engineering, 2026 – present",
+    "Member, Korean National Committee on Large Dams (Dam Safety Subcommittee), 2025 – present",
+    "Member, Korean Society of Civil Engineers, 2023 – present",
+    "Member, Earthquake Engineering Society of Korea, 2021 – present",
+    "Member, Korean Society of Geotechnical Engineers, 2016 – present"
+   ],
+   "title2": "Associate Director, KOCED Centrifuge Testing Center"
+  },
+  {
+   "id": "donghyeongchoi",
+   "name": "Dong-Hyeong Choi",
+   "degree": "Ph.D.",
+   "group": "postdoc",
+   "role": "Postdoctoral Researcher",
+   "since": "Fall 2025",
+   "affiliation": "",
+   "email": "donghyeong1105 at kaist.ac.kr",
+   "interests": [
+    "Soil liquefaction",
+    "Seismic incoherency"
+   ],
+   "education": [
+    "Ph.D., Civil and Environmental Engineering, KAIST, 2025",
+    "M.S., Civil and Environmental Engineering, KAIST, 2021",
+    "B.S., Geological Science, Pusan National University, 2019"
+   ],
+   "appointments": [],
+   "aliases": [
+    "Choi, D. H."
+   ],
+   "projects": [
+    "prj3"
+   ],
+   "links": {},
+   "photo": "/_blob/604cdc4d11798516471fce1c831adc6b",
+   "photo2": "",
+   "status": "current",
+   "face": {
+    "cx": 0.4773,
+    "cy": 0.3658,
+    "h": 0.1686,
+    "ar": 0.7085,
+    "nh": 868,
+    "src": "/_blob/604cdc4d11798516471fce1c831adc6b"
+   }
+  },
+  {
+   "id": "hwanwooseo",
+   "name": "Hwanwoo Seo",
+   "degree": "Ph.D.",
+   "group": "postdoc",
+   "role": "Postdoctoral Researcher",
+   "since": "Summer 2026",
+   "affiliation": "",
+   "email": "hwanwooseo at kaist.ac.kr",
+   "interests": [
+    "Ground motion modeling",
+    "Geophysical investigation"
+   ],
+   "education": [
+    "Ph.D., Disaster Management Engineering, UNIST, 2025",
+    "B.S., Environmental Science and Engineering, UNIST, 2019"
+   ],
+   "appointments": [],
+   "aliases": [
+    "Seo, H."
+   ],
+   "projects": [
+    "prj2"
+   ],
+   "links": {},
+   "photo": "/_blob/ca001fbd17cc4c0f76da776b5ad157c6",
+   "photo2": "",
+   "status": "current",
+   "face": {
+    "cx": 0.49,
+    "cy": 0.35,
+    "h": 0.191,
+    "ar": 0.7093023255813954,
+    "nh": 344,
+    "src": "/_blob/ca001fbd17cc4c0f76da776b5ad157c6"
+   }
+  },
+  {
+   "id": "jaewookang",
+   "name": "Jaewoo Kang",
+   "degree": "",
+   "group": "phd",
+   "role": "Ph.D. Student",
+   "since": "Fall 2025",
+   "affiliation": "",
+   "email": "jaewoo.kang at kaist.ac.kr",
+   "interests": [
+    "Dynamic soil-foundation-structure interaction"
+   ],
+   "education": [
+    "B.S., Civil and Environmental Engineering, KAIST, 2023"
+   ],
+   "appointments": [],
+   "aliases": [
+    "Kang, J."
+   ],
+   "links": {},
+   "photo": "/_blob/2e6c66ebd9e0abe7f786123078ac1403",
+   "photo2": "",
+   "status": "current",
+   "face": {
+    "cx": 0.4625,
+    "cy": 0.4313,
+    "h": 0.2284,
+    "ar": 0.75,
+    "nh": 832,
+    "src": "/_blob/2e6c66ebd9e0abe7f786123078ac1403"
+   }
+  },
+  {
+   "id": "jinyongkim",
+   "name": "Jinyong Kim",
+   "degree": "",
+   "group": "phd",
+   "role": "Ph.D. Student",
+   "since": "Spring 2027",
+   "affiliation": "",
+   "email": "wlsdyd0596 at kaist.ac.kr",
+   "interests": [
+    "Soil liquefaction",
+    "Dynamic soil-foundation-structure interaction"
+   ],
+   "education": [
+    "M.S., Civil and Environmental Engineering, KAIST, 2026",
+    "B.S., Civil Engineering, Kyung Hee University, 2023"
+   ],
+   "appointments": [],
+   "aliases": [
+    "Kim, J."
+   ],
+   "projects": [
+    "prj3",
+    "prj7"
+   ],
+   "links": {},
+   "photo": "/_blob/53fde91f37c0dada6bfb07f25b460bfb",
+   "photo2": "",
+   "status": "current",
+   "face": {
+    "cx": 0.4511,
+    "cy": 0.2879,
+    "h": 0.1399,
+    "ar": 0.75,
+    "nh": 1432,
+    "src": "/_blob/53fde91f37c0dada6bfb07f25b460bfb"
+   }
+  },
+  {
+   "id": "gunhakkim",
+   "name": "Gunhak Kim",
+   "degree": "",
+   "group": "ms",
+   "role": "M.S. Student",
+   "since": "Spring 2026",
+   "affiliation": "",
+   "email": "gunhak at kaist.ac.kr",
+   "interests": [
+    "Topographic effects on site amplification"
+   ],
+   "education": [
+    "B.S., Civil and Architectural Engineering, Sungkyunkwan University, 2026"
+   ],
+   "appointments": [],
+   "aliases": [
+    "Kim, G."
+   ],
+   "projects": [
+    "prj4"
+   ],
+   "links": {},
+   "photo": "/_blob/8730b658673d6be2d1478ea3ed757729",
+   "photo2": "",
+   "status": "current",
+   "face": {
+    "cx": 0.5944,
+    "cy": 0.2958,
+    "h": 0.2185,
+    "ar": 0.7503,
+    "nh": 857,
+    "src": "/_blob/8730b658673d6be2d1478ea3ed757729"
+   }
+  },
+  {
+   "id": "changsungyim",
+   "name": "Changsung Yim",
+   "degree": "",
+   "group": "ms",
+   "role": "M.S. Student",
+   "since": "Fall 2026",
+   "affiliation": "",
+   "email": "cs.yim at kaist.ac.kr",
+   "interests": [
+    "Centrifuge and numerical modeling of blast-induced ground response"
+   ],
+   "education": [
+    "B.S., Civil Engineering, Kyung Hee University, 2026"
+   ],
+   "appointments": [],
+   "aliases": [
+    "Yim, C."
+   ],
+   "links": {},
+   "photo": "/_blob/27de54150245b2b489f178013d2ddf0d",
+   "photo2": "",
+   "status": "current",
+   "face": {
+    "cx": 0.515,
+    "cy": 0.355,
+    "h": 0.27,
+    "ar": 0.6354,
+    "nh": 1728,
+    "src": "/_blob/27de54150245b2b489f178013d2ddf0d",
+    "manual": true
+   }
+  },
+  {
+   "id": "minseonglee",
+   "name": "Minseong Lee",
+   "degree": "",
+   "group": "ms",
+   "role": "M.S. Student",
+   "since": "Spring 2027",
+   "affiliation": "",
+   "email": "minseong at kaist.ac.kr",
+   "interests": [
+    "Geophysical investigation"
+   ],
+   "education": [
+    "B.S., Civil Engineering, Kyung Hee University, 2027"
+   ],
+   "appointments": [],
+   "aliases": [
+    "Lee, M."
+   ],
+   "projects": [
+    "prj1"
+   ],
+   "links": {},
+   "photo": "/_blob/69c3b0b5ab25c75435bac72fa965ce27",
+   "photo2": "",
+   "status": "current",
+   "face": {
+    "cx": 0.5167,
+    "cy": 0.3021,
+    "h": 0.2151,
+    "ar": 0.75,
+    "nh": 972,
+    "src": "/_blob/69c3b0b5ab25c75435bac72fa965ce27"
+   }
+  },
+  {
+   "id": "hyelimpark",
+   "name": "Hyelim Park",
+   "degree": "",
+   "group": "ug",
+   "role": "Undergraduate Researcher",
+   "since": "Spring 2025",
+   "affiliation": "",
+   "email": "hyelim040323 at kaist.ac.kr",
+   "interests": [
+    "Soil liquefaction",
+    "Probabilistic liquefaction hazard assessment"
+   ],
+   "education": [
+    "B.S. candidate, Civil and Environmental Engineering, KAIST"
+   ],
+   "appointments": [],
+   "aliases": [
+    "Park, H."
+   ],
+   "projects": [
+    "prj5"
+   ],
+   "links": {},
+   "photo": "/_blob/90bddd809654f7cb5948ecf9d23f661f",
+   "photo2": "",
+   "status": "current",
+   "face": {
+    "cx": 0.3776,
+    "cy": 0.3337,
+    "h": 0.2168,
+    "ar": 0.7496,
+    "nh": 1414,
+    "src": "/_blob/90bddd809654f7cb5948ecf9d23f661f"
+   }
+  },
+  {
+   "id": "kyeongminnoh",
+   "name": "Kyeongmin Noh",
+   "degree": "",
+   "group": "ug",
+   "role": "Undergraduate Researcher",
+   "since": "Fall 2025",
+   "affiliation": "",
+   "email": "nkm5714 at kaist.ac.kr",
+   "interests": [
+    "Ground motion modeling"
+   ],
+   "education": [
+    "B.S. candidate, Civil and Environmental Engineering, KAIST"
+   ],
+   "appointments": [],
+   "aliases": [
+    "Noh, K."
+   ],
+   "links": {},
+   "photo": "/_blob/905ccab9111f3028e89ab42e3f4f3016",
+   "photo2": "",
+   "status": "current",
+   "face": {
+    "cx": 0.3843,
+    "cy": 0.3427,
+    "h": 0.149,
+    "ar": 0.7502,
+    "nh": 1321,
+    "src": "/_blob/905ccab9111f3028e89ab42e3f4f3016"
+   }
+  },
+  {
+   "id": "wonilkim",
+   "name": "Wonil Kim",
+   "degree": "",
+   "group": "ug",
+   "role": "Undergraduate Researcher",
+   "since": "Fall 2026",
+   "affiliation": "",
+   "email": "korean1won at kaist.ac.kr",
+   "interests": [
+    "TBD"
+   ],
+   "education": [
+    "B.S. candidate, Civil and Environmental Engineering, KAIST"
+   ],
+   "appointments": [],
+   "aliases": [
+    "Kim, W."
+   ],
+   "links": {},
+   "photo": "/_blob/b62f4621904d1085fb011d97c3e86a86",
+   "photo2": "",
+   "status": "current",
+   "face": {
+    "cx": 0.47,
+    "cy": 0.25,
+    "h": 0.2,
+    "ar": 0.75,
+    "nh": 1152,
+    "src": "/_blob/b62f4621904d1085fb011d97c3e86a86"
+   }
+  },
+  {
+   "id": "chanseonlee",
+   "name": "Chan Seon Lee",
+   "degree": "",
+   "group": "staff",
+   "role": "Administrative Assistant",
+   "since": "",
+   "affiliation": "KOCED Geotechnical Centrifuge Testing Center",
+   "email": "lcs3013 at kaist.ac.kr",
+   "interests": [],
+   "education": [],
+   "appointments": [],
+   "aliases": [
+    "Lee, C. S."
+   ],
+   "links": {},
+   "photo": "/_blob/c73e3f00bfeab5e33c3182491c57a1ff",
+   "photo2": "",
+   "status": "current",
+   "face": {
+    "cx": 0.52,
+    "cy": 0.4612,
+    "h": 0.08,
+    "ar": 1,
+    "nh": 1280,
+    "src": "/_blob/c73e3f00bfeab5e33c3182491c57a1ff",
+    "manual": true
+   }
+  },
+  {
+   "id": "sungboklee",
+   "name": "Sung-Bok Lee",
+   "degree": "",
+   "group": "staff",
+   "role": "Researcher and Operations Manager",
+   "since": "",
+   "affiliation": "KOCED Geotechnical Centrifuge Testing Center",
+   "email": "lee_sb at kaist.ac.kr",
+   "interests": [],
+   "education": [],
+   "appointments": [],
+   "aliases": [
+    "Lee, S. B."
+   ],
+   "links": {},
+   "photo": "/_blob/f26dab579d7b7aac5d9c780b95b4e4ed",
+   "photo2": "",
+   "status": "current",
+   "face": {
+    "cx": 0.5535,
+    "cy": 0.3524,
+    "h": 0.3089,
+    "ar": 1,
+    "nh": 354,
+    "src": "/_blob/f26dab579d7b7aac5d9c780b95b4e4ed"
+   }
+  },
+  {
+   "id": "yonghyunkang",
+   "name": "Yonghyun Kang",
+   "degree": "",
+   "group": "staff",
+   "role": "Research Engineer",
+   "since": "",
+   "affiliation": "KOCED Geotechnical Centrifuge Testing Center",
+   "email": "sdthings0268 at guest.kaist.ac.kr",
+   "interests": [],
+   "education": [],
+   "appointments": [],
+   "aliases": [
+    "Kang, Y."
+   ],
+   "links": {},
+   "photo": "/_blob/330ddc1c779edb545ea3d9e5f24da96d",
+   "photo2": "",
+   "status": "current",
+   "face": {
+    "cx": 0.4894,
+    "cy": 0.3677,
+    "h": 0.3976,
+    "ar": 0.9984,
+    "nh": 1282,
+    "src": "/_blob/330ddc1c779edb545ea3d9e5f24da96d"
+   }
+  },
+  {
+   "id": "haewonseo-alumni",
+   "name": "Haewon Seo",
+   "degree": "",
+   "group": "ug",
+   "role": "Undergraduate",
+   "since": "",
+   "affiliation": "",
+   "email": "",
+   "interests": [],
+   "education": [],
+   "appointments": [],
+   "aliases": [],
+   "links": {},
+   "photo": "/_blob/8edfc3f9e051fb9a15a158afa4c68335",
+   "photo2": "",
+   "status": "alumni",
+   "years": "2026",
+   "now": "Department of Civil and Environmental Engineering, KAIST",
+   "alumniLevel": "Undergraduate",
+   "face": {
+    "cx": 0.7056,
+    "cy": 0.5427,
+    "h": 0.3097,
+    "ar": 0.7502,
+    "nh": 1357,
+    "src": "/_blob/8edfc3f9e051fb9a15a158afa4c68335"
+   }
+  },
+  {
+   "id": "nasutionahmadcarleone-alumni",
+   "name": "Nasution Ahmad Carleone",
+   "degree": "",
+   "group": "ug",
+   "role": "Undergraduate",
+   "status": "alumni",
+   "alumniLevel": "Undergraduate",
+   "years": "2025 – 2026",
+   "now": "Department of Civil and Environmental Engineering, KAIST",
+   "interests": [],
+   "education": [],
+   "appointments": [],
+   "aliases": [],
+   "links": {},
+   "photo": "",
+   "photo2": ""
+  },
+  {
+   "id": "jinyongkim-alumni",
+   "name": "Jinyong Kim",
+   "degree": "",
+   "group": "ms",
+   "role": "M.S. Student",
+   "status": "alumni",
+   "alumniLevel": "M.S.",
+   "years": "2024 – 2025",
+   "now": "Department of Civil and Environmental Engineering, KAIST; primary advisor Prof. Jinhyun Choo (SNU)",
+   "interests": [],
+   "education": [],
+   "appointments": [],
+   "aliases": [],
+   "links": {},
+   "photo": "",
+   "photo2": ""
+  },
+  {
+   "id": "sungwoojoo-alumni",
+   "name": "Sungwoo Joo",
+   "degree": "",
+   "group": "ug",
+   "role": "Undergraduate",
+   "status": "alumni",
+   "alumniLevel": "Undergraduate",
+   "years": "2025",
+   "now": "Department of Chemical and Biomolecular Engineering, KAIST",
+   "interests": [],
+   "education": [],
+   "appointments": [],
+   "aliases": [],
+   "links": {},
+   "photo": "",
+   "photo2": ""
+  },
+  {
+   "id": "sumincha-alumni",
+   "name": "Sumin Cha",
+   "degree": "",
+   "group": "ug",
+   "role": "Undergraduate",
+   "status": "alumni",
+   "alumniLevel": "Undergraduate",
+   "years": "2025",
+   "now": "Department of Mechanical Engineering, POSTECH",
+   "interests": [],
+   "education": [],
+   "appointments": [],
+   "aliases": [],
+   "links": {},
+   "photo": "",
+   "photo2": ""
+  },
+  {
+   "id": "tiffanylim-alumni",
+   "name": "Tiffany Lim",
+   "degree": "",
+   "group": "ug",
+   "role": "Undergraduate intern",
+   "status": "alumni",
+   "alumniLevel": "Undergraduate intern",
+   "years": "2025",
+   "now": "Department of Environmental Earth Systems Science, NTU Singapore",
+   "interests": [],
+   "education": [],
+   "appointments": [],
+   "aliases": [],
+   "links": {},
+   "photo": "",
+   "photo2": ""
+  }
+ ],
+ "alumni": [],
+ "publications": [
+  {
+   "id": "j27",
+   "type": "journal",
+   "year": 2027,
+   "authors": "Hwang, Y. W.*, Wang, J. S., Yang, C. H., Liang, J., and Ko, K. W.",
+   "title": "A Probabilistic Energy-Based Framework for Performance-Based Liquefaction Hazard Assessment: From Triggering to Consequence",
+   "venue": "Soil Dynamics and Earthquake Engineering",
+   "detail": "Vol. 212, 110717",
+   "doi": "10.1016/j.soildyn.2026.110717"
+  },
+  {
+   "id": "j28",
+   "type": "journal",
+   "year": 2026,
+   "authors": "Bancroft, M., Ko, K. W., DeJong, J.*, Gardner, M. H., Montgomery, J., Wilson, D., Chen, G., and Friesen, S.",
+   "title": "Scaling effects of g-level and fluid viscosity on flow velocity through transverse cracks in embankments",
+   "venue": "International Journal of Physical Modelling in Geotechnics",
+   "detail": "Ahead of print",
+   "doi": "10.1680/jphmg.26.00017"
+  },
+  {
+   "id": "j26",
+   "type": "journal",
+   "year": 2026,
+   "authors": "Kayen, R. and Ko, K. W.*",
+   "title": "Energy-Based Methods for Seismic Soil Liquefaction: Past, Present, and Future",
+   "venue": "Indian Geotechnical Journal",
+   "detail": "Vol. 56, No. 9, pp. 4400–4411",
+   "doi": "10.1007/s40098-026-01480-y",
+   "note": "Keynote paper, Indian Geotechnical Conference 2025"
+  },
+  {
+   "id": "j25",
+   "type": "journal",
+   "year": 2026,
+   "authors": "Park, J., An, J. B., Ko, K. W.*, and Cho, G. C.*",
+   "title": "Soil-tunnel interaction for segmental linings with non-planar longitudinal joints via centrifuge modeling",
+   "venue": "Tunnelling and Underground Space Technology",
+   "detail": "Vol. 168, Part 2, 107206",
+   "doi": "10.1016/j.tust.2025.107206"
+  },
+  {
+   "id": "j24",
+   "type": "journal",
+   "year": 2025,
+   "authors": "Ko, K. W.*, Kayen, R., and Nweke, C.",
+   "title": "Estimation of Timing of Liquefaction using Spectral Energy Ratio",
+   "venue": "Journal of Geotechnical and Geoenvironmental Engineering",
+   "detail": "Vol. 151, No. 4, 04025017",
+   "doi": "10.1061/JGGEFK.GTENG-12442",
+   "note": "Selected as ASCE Editor's Choice"
+  },
+  {
+   "id": "j23",
+   "type": "journal",
+   "year": 2024,
+   "authors": "Ko, K. W.*, Kayen, R., Kokusho, T., Ilgac, M., Nozu, A., and Nweke, C.",
+   "title": "Energy-Based Liquefaction Evaluation: A Case Study at the Port of Kushiro, Hokkaido, 2003 Tokachi-Oki Earthquake",
+   "venue": "Journal of Geotechnical and Geoenvironmental Engineering",
+   "detail": "Vol. 150, No. 10, 05024010",
+   "doi": "10.1061/JGGEFK.GTENG-11989"
+  },
+  {
+   "id": "j22",
+   "type": "journal",
+   "year": 2024,
+   "authors": "Ko, K. W. and Kayen, R.*",
+   "title": "Energy-Based and Strain-Based Methods for Estimation of Pore Water Pressure within Liquefied Soil Layers",
+   "venue": "Journal of Geotechnical and Geoenvironmental Engineering",
+   "detail": "Vol. 150, No. 10, 04224086",
+   "doi": "10.1061/JGGEFK.GTENG-11458"
+  },
+  {
+   "id": "j21",
+   "type": "journal",
+   "year": 2024,
+   "authors": "Lee, J. S.*, Lee, S. U., and Ko, K. W.",
+   "title": "Effect of Strong Motion on Liquefaction-Induced Settlement of Shallow Foundations using 3D Numerical Analysis",
+   "venue": "KSCE Journal of Civil Engineering",
+   "detail": "Vol. 28, No. 8, pp. 3224–3236",
+   "doi": "10.1007/s12205-024-2675-y"
+  },
+  {
+   "id": "j20",
+   "type": "journal",
+   "year": 2024,
+   "authors": "Choi, D. H., Kwon, T. H., and Ko, K. W.*",
+   "title": "Centrifuge modeling of soil liquefaction of a Pohang sand layer during the 2017 Pohang earthquake",
+   "venue": "KSCE Journal of Civil Engineering",
+   "detail": "Vol. 28, No. 8, pp. 3176–3191",
+   "doi": "10.1007/s12205-024-1228-8"
+  },
+  {
+   "id": "j19",
+   "type": "journal",
+   "year": 2024,
+   "authors": "Ko, K. W., Lee, S. B., Oh, T. S., Kim, N. R., and Kim, J. H.*",
+   "title": "Performance Evaluation of Sand Pluviation Methods Considering Spatial Variation in Model Box",
+   "venue": "KSCE Journal of Civil Engineering",
+   "detail": "Vol. 28, No. 12, pp. 5452–5463",
+   "doi": "10.1007/s12205-024-2093-1"
+  },
+  {
+   "id": "j18",
+   "type": "journal",
+   "year": 2023,
+   "authors": "Ko, K. W. and Kayen, R.*",
+   "title": "Effect of Structure-to-Foundation Mass Ratio in Analytical Modeling of Soil-Foundation-Structure Interaction During Earthquakes",
+   "venue": "Soil Dynamics and Earthquake Engineering",
+   "detail": "Vol. 172, 108050",
+   "doi": "10.1016/j.soildyn.2023.108050"
+  },
+  {
+   "id": "j17",
+   "type": "journal",
+   "year": 2023,
+   "authors": "Ko, K. W., Ha, J. G., Lee, J. S., and Cho, G. C.*",
+   "title": "Sensitivity Analysis of Mass Ratio Effect on Settlement and Seismic Response of Shallow Foundation Using Numerical Simulation",
+   "venue": "Geomechanics and Engineering",
+   "detail": "Vol. 34, No. 6, pp. 649–664",
+   "doi": "10.12989/gae.2023.34.6.649"
+  },
+  {
+   "id": "j16",
+   "type": "journal",
+   "year": 2022,
+   "authors": "Lee, J. S.*, Park, C. S., Kwon, K. Y., Song, J. H., Kim, K. J., Kim, N. S., and Ko, K. W.",
+   "title": "Numerical back-analysis of caisson quay walls in the Yeong-il bay port during the 2017 Pohang earthquake",
+   "venue": "KSCE Journal of Civil Engineering",
+   "detail": "Vol. 26, No. 10, pp. 4290–4301",
+   "doi": "10.1007/s12205-022-0950-3"
+  },
+  {
+   "id": "j15",
+   "type": "journal",
+   "year": 2022,
+   "authors": "Kim, Y. S., Lee, M. G., Cho, G. C., and Ko, K. W.*",
+   "title": "Inertial Behavior of Gravity-Type Quay Wall: A Case Study Using Dynamic Centrifuge Test",
+   "venue": "Soil Dynamics and Earthquake Engineering",
+   "detail": "Vol. 155, 107196",
+   "doi": "10.1016/j.soildyn.2022.107196"
+  },
+  {
+   "id": "j14",
+   "type": "journal",
+   "year": 2022,
+   "authors": "Ko, K. W., Ha, J. G.*, and Kim, D. S.",
+   "title": "Analytical Evaluation and Experimental Validation on Dynamic Rocking Behavior for Shallow Foundation Considering Structural Response",
+   "venue": "Earthquake Engineering and Engineering Vibration",
+   "detail": "Vol. 21, No. 1, pp. 37–51",
+   "doi": "10.1007/s11803-022-2075-6"
+  },
+  {
+   "id": "j13",
+   "type": "journal",
+   "year": 2022,
+   "authors": "Kim, Y. A., Lee, H. I., Ko, K. W.*, and Kwon, T. H.",
+   "title": "Centrifuge modeling and analytical validation of seismic amplification in a slope during earthquakes – Implications to seismic slope stability analysis",
+   "venue": "Soil Dynamics and Earthquake Engineering",
+   "detail": "Vol. 163, 107502",
+   "doi": "10.1016/j.soildyn.2022.107502"
+  },
+  {
+   "id": "j12",
+   "type": "journal",
+   "year": 2021,
+   "authors": "Ko, K. W. and Ha, J. G.*",
+   "title": "Ground Motion Intensity Measure to Evaluate Seismic Performance of Rocking Foundation System",
+   "venue": "Earthquakes and Structures",
+   "detail": "Vol. 21, No. 6, pp. 563–576",
+   "doi": "10.12989/eas.2021.21.6.563"
+  },
+  {
+   "id": "j11",
+   "type": "journal",
+   "year": 2021,
+   "authors": "Ko, K. W., Ha, J. G., Park, H. J., and Kim, D. S.*",
+   "title": "Investigation of Period-Lengthening Ratio for Single-Degree-of-Freedom Structures Using Dynamic Centrifuge Test",
+   "venue": "Journal of Earthquake Engineering",
+   "detail": "Vol. 25, No. 7, pp. 1358–1380",
+   "doi": "10.1080/13632469.2019.1576557"
+  },
+  {
+   "id": "j10",
+   "type": "journal",
+   "year": 2021,
+   "authors": "Manandhar, S., Kim, S. N., Ha, J. G., Ko, K. W., Lee, M. G., and Kim, D. S.*",
+   "title": "Liquefaction evaluation using frequency characteristics of acceleration records in KAIST centrifuge tests for LEAP",
+   "venue": "Soil Dynamics and Earthquake Engineering",
+   "detail": "Vol. 140, 106332",
+   "doi": "10.1016/j.soildyn.2020.106332"
+  },
+  {
+   "id": "j09",
+   "type": "journal",
+   "year": 2021,
+   "authors": "Jeong, Y. H., Kim, J. H., Ko, K. W., and Park, H. J.*",
+   "title": "Simplified Estimation of Rotational Stiffness of Tripod Foundation for Offshore Wind Turbine under Cyclic Loadings",
+   "venue": "Applied Ocean Research",
+   "detail": "Vol. 112, 102697",
+   "doi": "10.1016/j.apor.2021.102697"
+  },
+  {
+   "id": "j08",
+   "type": "journal",
+   "year": 2021,
+   "authors": "Jeong, Y. H., Ko, K. W., Kim, D. S., and Kim, J. H.*",
+   "title": "Studies on Cyclic Behavior of Tripod Suction Bucket Foundation System supporting Offshore Wind Turbine using Centrifuge Model Tests",
+   "venue": "Wind Energy",
+   "detail": "Vol. 24, No. 5, pp. 515–529",
+   "doi": "10.1002/we.2586",
+   "note": "Top Cited Article 2022"
+  },
+  {
+   "id": "j07",
+   "type": "journal",
+   "year": 2020,
+   "authors": "Park, H. J., Ko, K. W.*, Song, Y. H., Song, M. J., Jin, S., Ha, J. G., and Kim, D. S.*",
+   "title": "Centrifuge modeling of disconnected piled raft using vertical pushover tests",
+   "venue": "Acta Geotechnica",
+   "detail": "Vol. 15, No. 9, pp. 2637–2648",
+   "doi": "10.1007/s11440-020-00928-6"
+  },
+  {
+   "id": "j06",
+   "type": "journal",
+   "year": 2020,
+   "authors": "Ko, K. W., Ha, J. G., and Kim, D. S.*",
+   "title": "Structural Inertial Interaction Effects on Foundation Behavior",
+   "venue": "Soil Dynamics and Earthquake Engineering",
+   "detail": "Vol. 135, 106238",
+   "doi": "10.1016/j.soildyn.2020.106238"
+  },
+  {
+   "id": "j05",
+   "type": "journal",
+   "year": 2019,
+   "authors": "Ko, K. W., Park, H. J.*, Ha, J. G., Jin, S., Song, Y. H., Song, M. J., and Kim, D. S.*",
+   "title": "Evaluation of Dynamic Bending Moment of Disconnected Piled Raft via Centrifuge Tests",
+   "venue": "Canadian Geotechnical Journal",
+   "detail": "Vol. 56, pp. 1917–1928",
+   "doi": "10.1139/cgj-2018-0248"
+  },
+  {
+   "id": "j04",
+   "type": "journal",
+   "year": 2019,
+   "authors": "Ko, K. W., Ha, J. G., Park, H. J., and Kim, D. S.*",
+   "title": "Centrifuge Modeling of Improved Design for Rocking Foundation Using Short Piles",
+   "venue": "Journal of Geotechnical and Geoenvironmental Engineering",
+   "detail": "Vol. 145, No. 8, 04019031",
+   "doi": "10.1061/(ASCE)GT.1943-5606.0002064"
+  },
+  {
+   "id": "j03",
+   "type": "journal",
+   "year": 2019,
+   "authors": "Ha, J. G., Ko, K. W., Jo, S. B., Park, H. J., and Kim, D. S.*",
+   "title": "Investigation of seismic performance of unconnected pile foundations using dynamic centrifuge tests",
+   "venue": "Bulletin of Earthquake Engineering",
+   "detail": "Vol. 17, No. 5, pp. 2433–2458",
+   "doi": "10.1007/s10518-018-00530-y"
+  },
+  {
+   "id": "j02",
+   "type": "journal",
+   "year": 2018,
+   "authors": "Ko, K. W., Ha, J. G., Park, H. J., and Kim, D. S.*",
+   "title": "Comparison between cyclic and dynamic rocking behavior for embedded shallow foundation using centrifuge tests",
+   "venue": "Bulletin of Earthquake Engineering",
+   "detail": "Vol. 16, No. 11, pp. 5171–5193",
+   "doi": "10.1007/s10518-018-0409-6"
+  },
+  {
+   "id": "j01",
+   "type": "journal",
+   "year": 2018,
+   "authors": "Ko, K. W., Ha, J. G., Park, H. J., and Kim, D. S.*",
+   "title": "Soil-rounding effect on embedded rocking foundation via horizontal slow cyclic tests",
+   "venue": "Journal of Geotechnical and Geoenvironmental Engineering",
+   "detail": "Vol. 144, No. 3, 04018004",
+   "doi": "10.1061/(ASCE)GT.1943-5606.0001848"
+  },
+  {
+   "id": "c24",
+   "type": "conference",
+   "year": 2026,
+   "authors": "Kang, J. and Ko, K. W.",
+   "title": "Time History-Based Validation of Numerical Modeling for Dynamic Soil-Foundation-Structure Interaction",
+   "venue": "37th KKHTCNN Symposium on Civil Engineering",
+   "detail": "Taipei, Taiwan, November 2026"
+  },
+  {
+   "id": "c23",
+   "type": "conference",
+   "year": 2026,
+   "authors": "Kim, J. and Ko, K. W.",
+   "title": "Arias Intensity-Based Cumulative Strain Energy Estimation",
+   "venue": "37th KKHTCNN Symposium on Civil Engineering",
+   "detail": "Taipei, Taiwan, November 2026"
+  },
+  {
+   "id": "c22",
+   "type": "conference",
+   "year": 2026,
+   "authors": "Park, H. and Ko, K. W.",
+   "title": "Identification of Uncertainty Attribution for Liquefaction Triggering Assessment in the Pohang Region",
+   "venue": "37th KKHTCNN Symposium on Civil Engineering",
+   "detail": "Taipei, Taiwan, November 2026"
+  },
+  {
+   "id": "c21",
+   "type": "conference",
+   "year": 2026,
+   "authors": "Ko, K. W., Bancroft, M. J., DeJong, J., Wilson, D., Boulanger, R., Montgomery, J., Chen, W. Y., and Friesen, S.",
+   "title": "Crack propagation mechanisms in dams and levees caused by vertical offsets in the foundation",
+   "venue": "21st International Conference on Soil Mechanics and Geotechnical Engineering (ICSMGE 2026)",
+   "detail": "Vienna, Austria, June 2026"
+  },
+  {
+   "id": "c20",
+   "type": "conference",
+   "year": 2026,
+   "authors": "Bancroft, M. J., Ko, K. W., DeJong, J., Gardner, M., Montgomery, J., Chen, W. Y., and Friesen, S.",
+   "title": "Scaling effects of g-level and fluid viscosity on flow velocity through transverse cracks in embankment dams and levees",
+   "venue": "11th International Conference on Physical Modelling in Geotechnics (ICPMG 2026)",
+   "detail": "Zurich, Switzerland, June 2026"
+  },
+  {
+   "id": "c19",
+   "type": "conference",
+   "year": 2026,
+   "authors": "Park, D. Y., Choi, D. H., Ko, K. W., Kwon, T. H., and Cho, G. C.",
+   "title": "Soil liquefaction mitigation using crosslinked xanthan gum treatment on coarse sand using a dynamic centrifuge test",
+   "venue": "11th International Conference on Physical Modelling in Geotechnics (ICPMG 2026)",
+   "detail": "Zurich, Switzerland, June 2026"
+  },
+  {
+   "id": "c18",
+   "type": "conference",
+   "year": 2026,
+   "authors": "Bancroft, M. J., Ko, K. W., DeJong, J., Montgomery, J., Friesen, S., and Chen, W. Y.",
+   "title": "Centrifuge Modeling of Cracking and Internal Erosion in Embankment Dams and Levees",
+   "venue": "2026 Annual USSD Conference",
+   "detail": "",
+   "url": "https://ussd.conferencespot.org/2026/content?act=catalyst_activity_53209"
+  },
+  {
+   "id": "c17",
+   "type": "conference",
+   "year": 2024,
+   "authors": "Choi, D. H., Ko, K. W., Lee, S. B., Cho, G. C., and Kwon, T. H.",
+   "title": "Performance Validation of Equivalent Shear Beam Model Container for Dynamic Centrifuge Tests",
+   "venue": "8th International Conference on Earthquake Geotechnical Engineering (8ICEGE)",
+   "detail": "Osaka, Japan, May 7–10, 2024"
+  },
+  {
+   "id": "c16",
+   "type": "conference",
+   "year": 2022,
+   "authors": "Ko, K. W.",
+   "title": "Structural Inertia Impacts on System Deformation under Strong Earthquakes: Case Studies using Dynamic Centrifuge Tests",
+   "venue": "10th International Conference on Physical Modelling in Geotechnics (ICPMG 2022)",
+   "detail": "Daejeon, Korea, September 2022",
+   "note": "Bright Spark Lecture Award"
+  },
+  {
+   "id": "c15",
+   "type": "conference",
+   "year": 2022,
+   "authors": "Park, H. J. and Ko, K. W.",
+   "title": "Advantages of the disconnected piled raft on vertical and seismic load transfer",
+   "venue": "10th International Conference on Physical Modelling in Geotechnics (ICPMG 2022)",
+   "detail": "Daejeon, Korea, September 2022",
+   "note": "Keynote lecture"
+  },
+  {
+   "id": "c14",
+   "type": "conference",
+   "year": 2022,
+   "authors": "Ko, K. W., Ha, J. G., and Cho, G. C.",
+   "title": "Prediction of Maximum Rotation of Rocking Foundation Considering Structural Response During Strong Earthquakes",
+   "venue": "10th International Conference on Physical Modelling in Geotechnics (ICPMG 2022)",
+   "detail": "Daejeon, Korea, September 2022"
+  },
+  {
+   "id": "c13",
+   "type": "conference",
+   "year": 2022,
+   "authors": "Kim, Y. A., Ko, K. W., Lee, H. I., and Kwon, T. H.",
+   "title": "Assessment of Intensity Measures for Seismic Slope Displacement Using Centrifuge Tests",
+   "venue": "10th International Conference on Physical Modelling in Geotechnics (ICPMG 2022)",
+   "detail": "Daejeon, Korea, September 2022"
+  },
+  {
+   "id": "c12",
+   "type": "conference",
+   "year": 2022,
+   "authors": "Choi, D. H., Ko, K. W., and Kwon, T. H.",
+   "title": "Centrifuge Modelling for Dynamic Behaviour of Shallow Foundation on Liquefied Soil",
+   "venue": "10th International Conference on Physical Modelling in Geotechnics (ICPMG 2022)",
+   "detail": "Daejeon, Korea, September 2022"
+  },
+  {
+   "id": "c11",
+   "type": "conference",
+   "year": 2021,
+   "authors": "Ko, K. W., Choi, D. H., Kim, Y. J., Kwon, T. H., and Cho, G. C.",
+   "title": "Centrifuge modeling of soil liquefaction of a Pohang sand layer during the 2017 Pohang earthquake",
+   "venue": "3rd Asian Conference on Physical Modelling in Geotechnics (Asiafuge 2021)",
+   "detail": "Singapore, November 2021"
+  },
+  {
+   "id": "c10",
+   "type": "conference",
+   "year": 2020,
+   "authors": "Kim, Y. S., Ko, K. W., and Kim, D. S.",
+   "title": "Investigation of the dynamic behavior of gravity-type quay wall under saturated condition",
+   "venue": "4th European Conference on Physical Modelling in Geotechnics",
+   "detail": "Luleå, Sweden, September 2020"
+  },
+  {
+   "id": "c09",
+   "type": "conference",
+   "year": 2019,
+   "authors": "Kim, Y. S., Ko, K. W., and Kim, D. S.",
+   "title": "Dynamic centrifuge testing to investigate the dynamic behavior of gravity-type quay wall",
+   "venue": "32nd KKHTCNN Symposium on Civil Engineering",
+   "detail": "Daejeon, Korea, October 2019"
+  },
+  {
+   "id": "c08",
+   "type": "conference",
+   "year": 2019,
+   "authors": "Kim, D. S., Ko, K. W., Park, H. J., Ha, J. G., and Manandhar, S.",
+   "title": "Dynamic centrifuge tests for soil-foundation-structure interaction problems: disconnected piled raft (DPR)",
+   "venue": "7th International Conference on Earthquake Geotechnical Engineering (7ICEGE)",
+   "detail": "Rome, Italy, June 17–20, 2019",
+   "note": "Keynote lecture, presented by K. W. Ko"
+  },
+  {
+   "id": "c07",
+   "type": "conference",
+   "year": 2018,
+   "authors": "Ko, K. W., Ha, J. G., Park, H. J., and Kim, D. S.",
+   "title": "Evaluation of period-lengthening ratio (PLR) of single-degree-of-freedom structure via dynamic centrifuge tests",
+   "venue": "9th International Conference on Physical Modelling in Geotechnics (ICPMG 2018)",
+   "detail": "London, United Kingdom, July 2018"
+  },
+  {
+   "id": "c06",
+   "type": "conference",
+   "year": 2018,
+   "authors": "Ko, K. W., Ha, J. G., Park, H. J., and Kim, D. S.",
+   "title": "Investigation of Rocking Mechanism of Shallow Foundation via Centrifuge Tests",
+   "venue": "5th Geotechnical Earthquake Engineering and Soil Dynamics Conference (GEESD V)",
+   "detail": "Austin, Texas, USA, June 2018"
+  },
+  {
+   "id": "c05",
+   "type": "conference",
+   "year": 2018,
+   "authors": "Kim, D. S. and Ko, K. W.",
+   "title": "Centrifuge modeling of disconnected piled raft (DPR): Vertical load-transfer and seismic behavior",
+   "venue": "7th Technical Conference in Eastern Asia on Geo-Natural Disasters",
+   "detail": "Chengdu, China, May 2018",
+   "note": "Invited talk"
+  },
+  {
+   "id": "c04",
+   "type": "conference",
+   "year": 2017,
+   "authors": "Ko, K. W., Ha, J. G., Park, H. J., Lee, H., and Kim, D. S.",
+   "title": "Evaluation of dynamic bending moment of disconnected pile foundation via dynamic centrifuge tests",
+   "venue": "30th KKHTCNN Symposium on Civil Engineering",
+   "detail": "Taipei, Taiwan, November 2017"
+  },
+  {
+   "id": "c03",
+   "type": "conference",
+   "year": 2017,
+   "authors": "Ha, J. G., Park, H. J., Kim, D. S., Lee, M. G., and Ko, K. W.",
+   "title": "Evaluation of seismic behavior of disconnected pile foundation via dynamic centrifuge tests",
+   "venue": "6th International Young Geotechnical Engineers' Conference (iYGEC6)",
+   "detail": "Seoul, Korea, September 2017"
+  },
+  {
+   "id": "c02",
+   "type": "conference",
+   "year": 2017,
+   "authors": "Ko, K. W., Ha, J. G., Park, H. J., and Kim, D. S.",
+   "title": "Comparison of rocking behavior between conventional and new-type of shallow foundations via centrifuge tests",
+   "venue": "3rd International Conference on Performance-based Design in Earthquake Geotechnical Engineering (PBD-III)",
+   "detail": "Vancouver, Canada, July 2017"
+  },
+  {
+   "id": "c01",
+   "type": "conference",
+   "year": 2016,
+   "authors": "Ko, K. W., Ha, J. G., Park, H. J., and Kim, D. S.",
+   "title": "Soil rounding effect of rocking foundation via centrifuge tests",
+   "venue": "29th KKHTCNN Symposium on Civil Engineering",
+   "detail": "Hong Kong, December 2016"
+  },
+  {
+   "id": "kj4",
+   "type": "kjournal",
+   "year": 2020,
+   "authors": "Kim, Y. A., Lee, H. I., Ko, K. W., and Kim, D. S.*",
+   "title": "Validation of Equivalent Shear Beam Container Using Dynamic Centrifuge Tests",
+   "venue": "Journal of the Korean Geotechnical Society",
+   "detail": "Vol. 36, No. 11, pp. 61-70"
+  },
+  {
+   "id": "kj3",
+   "type": "kjournal",
+   "year": 2020,
+   "authors": "Kim, Y. J., Ko, K. W., Kim, B. M., Park, D. H., Kim, K. S., Han, J. T., and Kim, D. S.*",
+   "title": "Evaluation of Liquefaction Triggering for the Pohang Area Based on SPT and CPT Tests",
+   "venue": "Journal of the Korean Geotechnical Society",
+   "detail": "Vol. 36, No. 10, pp. 57-71"
+  },
+  {
+   "id": "kj2",
+   "type": "kjournal",
+   "year": 2020,
+   "authors": "Kim, Y. J., Ko, K. W., Manandhar, S., Kim, B., and Kim, D. S.*",
+   "title": "Overview on Standards for Liquefaction Triggering Evaluation using the Simplified Method",
+   "venue": "Journal of the Earthquake Engineering Society of Korea",
+   "detail": "Vol. 24, No. 5, pp. 197-209"
+  },
+  {
+   "id": "kj1",
+   "type": "kjournal",
+   "year": 2016,
+   "authors": "Ko, K. W., Ha, J. G., Park, H. J., and Kim, D. S.*",
+   "title": "Evaluation of Rocking Mechanism for Embedded Shallow Foundation via Horizontal Slow Cyclic Tests",
+   "venue": "Journal of the Korean Geotechnical Society",
+   "detail": "Vol. 32, No. 8, pp. 47-59"
+  },
+  {
+   "id": "kc17",
+   "type": "kconference",
+   "year": 2026,
+   "authors": "Kim, J. and Ko, K. W.*",
+   "title": "Arias Intensity-Based Damping Ratio Estimation and Experimental Validation",
+   "venue": "2026 Fall Korean Geotechnical Society Conference",
+   "detail": "Gangwon-do, Korea, September 2026",
+   "doi": "",
+   "url": "",
+   "note": "Best Oral Presentation Award"
+  },
+  {
+   "id": "kc16",
+   "type": "kconference",
+   "year": 2026,
+   "authors": "Kim, G. and Ko, K. W.*",
+   "title": "SH-Wave Transfer Function for Topographic Amplification",
+   "venue": "2026 Fall Korean Geotechnical Society Conference",
+   "detail": "Gangwon-do, Korea, September 2026",
+   "doi": "",
+   "url": "",
+   "note": "Outstanding Poster Award"
+  },
+  {
+   "id": "kc15",
+   "type": "kconference",
+   "year": 2026,
+   "authors": "Park, H. and Ko, K. W.*",
+   "title": "Seismological Model for RVT-Based Input Motion Simulation and Application to Liquefaction Evaluation",
+   "venue": "2026 Fall Korean Geotechnical Society Conference",
+   "detail": "Gangwon-do, Korea, September 2026"
+  },
+  {
+   "id": "kc14",
+   "type": "kconference",
+   "year": 2026,
+   "authors": "Choi, D. H., Amalesh, J., Badu, P., and Ko, K. W.*",
+   "title": "Energy-Based Liquefaction Evaluation using Field Vibroseis Shaking",
+   "venue": "2026 Spring Earthquake Engineering Society of Korea Conference",
+   "detail": "Gyeongju, Korea, March 2026"
+  },
+  {
+   "id": "kc13",
+   "type": "kconference",
+   "year": 2025,
+   "authors": "Lee, S. B., Kang, Y. H., Won, J., and Ko, K. W.*",
+   "title": "Evaluation of the Behavior of Offshore Wind Friction-supported Structures Using Centrifuge Model Testing",
+   "venue": "Korea Wind Energy Association Conference 2025",
+   "detail": "Jeju Island, Korea, November 2025"
+  },
+  {
+   "id": "kc12",
+   "type": "kconference",
+   "year": 2024,
+   "authors": "Choi, D. H., Ko, K. W., and Kwon, T. H.",
+   "title": "Use of dynamic centrifuge experiments for assessing SFSI of shallow footings on liquefied soil",
+   "venue": "2024 Fall Korean Geotechnical Society Conference",
+   "detail": "Busan, Korea, September 2024"
+  },
+  {
+   "id": "kc11",
+   "type": "kconference",
+   "year": 2021,
+   "authors": "Ko, K. W. and Lee, J. S.",
+   "title": "Investigation of Liquefied Soil Layer Using Dynamic Centrifuge Test and Numerical Analysis",
+   "venue": "2021 Fall Korean Geotechnical Society Conference",
+   "detail": "Seoul, Korea, October 2021"
+  },
+  {
+   "id": "kc10",
+   "type": "kconference",
+   "year": 2021,
+   "authors": "Kim, Y. A., Ko, K. W., Kim, D. S., Kwon, T. H., and Lee, H. I.",
+   "title": "Investigation of Amplification Characteristics in a Slope During Earthquakes Using Centrifuge Tests",
+   "venue": "2021 Spring Korean Geotechnical Society Conference",
+   "detail": "Seoul, Korea, March 2021"
+  },
+  {
+   "id": "kc9",
+   "type": "kconference",
+   "year": 2021,
+   "authors": "Ko, K. W., Park, H. J., Ha, J. G., Jin, S., Song, Y. H., and Song, M. J.",
+   "title": "Evaluation of Dynamic Bending Moment of Disconnected Piled Raft Using Centrifuge Tests",
+   "venue": "2021 Spring Korean Geotechnical Society Conference",
+   "detail": "Seoul, Korea, March 2021"
+  },
+  {
+   "id": "kc8",
+   "type": "kconference",
+   "year": 2020,
+   "authors": "Ko, K. W., Choi, D. H., Kim, Y. J., and Kim, D. S.",
+   "title": "Centrifuge Modeling for Simulating Liquefaction of Pohang Sand Layer During Earthquake",
+   "venue": "2020 Fall Korean Geotechnical Society Conference",
+   "detail": "Seoul, Korea, September 2020"
+  },
+  {
+   "id": "kc7",
+   "type": "kconference",
+   "year": 2020,
+   "authors": "Kim, Y. A., Ko, K. W., Lee, H. I., and Kim, D. S.",
+   "title": "Evaluation of Dynamic Behavior of Slope During Earthquakes Using Centrifuge Model Tests",
+   "venue": "2020 Fall Korean Geotechnical Society Conference",
+   "detail": "Seoul, Korea, September 2020"
+  },
+  {
+   "id": "kc6",
+   "type": "kconference",
+   "year": 2019,
+   "authors": "Kim, Y. S., Ko, K. W., and Kim, D. S.",
+   "title": "Dynamic centrifuge testing to investigate the dynamic behavior of gravity-type quay wall",
+   "venue": "2019 Fall Korean Geotechnical Society Conference",
+   "detail": "Seoul, Korea, September 2019"
+  },
+  {
+   "id": "kc5",
+   "type": "kconference",
+   "year": 2019,
+   "authors": "Ha, J. G., Ko, K. W., and Kim, D. S.",
+   "title": "Experimental Investigation of Soil-Structure Interaction Effect on Seismic Structural Response using Centrifuge Test",
+   "venue": "Transactions of the Korean Nuclear Society Spring Meeting",
+   "detail": "Jeju, Korea, May 2019"
+  },
+  {
+   "id": "kc4",
+   "type": "kconference",
+   "year": 2018,
+   "authors": "Ko, K. W., Ha, J. G., Park, H. J., and Kim, D. S.",
+   "title": "Evaluation of Rocking Behavior of Shallow Foundation using Short Piles",
+   "venue": "2018 Fall Earthquake Engineering Society of Korea Conference",
+   "detail": "Gangwon-do, Korea, September 2018"
+  },
+  {
+   "id": "kc3",
+   "type": "kconference",
+   "year": 2017,
+   "authors": "Ha, J. G., Ko, K. W., Park, H. J., and Kim, D. S.",
+   "title": "Evaluation of Rocking Behavior for Embedded Shallow Foundation using Dynamic Centrifuge Tests",
+   "venue": "2017 Spring Earthquake Engineering Society of Korea Conference",
+   "detail": "Seoul, Korea, March 2017"
+  },
+  {
+   "id": "kc2",
+   "type": "kconference",
+   "year": 2016,
+   "authors": "Ko, K. W., Ha, J. G., Park, H. J., and Kim, D. S.",
+   "title": "Evaluation of Rocking Behavior of Various Type Foundations via Horizontal Slow Cyclic Test",
+   "venue": "KSCE 2016 Convention",
+   "detail": "Jeju, Korea, October 2016"
+  },
+  {
+   "id": "kc1",
+   "type": "kconference",
+   "year": 2016,
+   "authors": "Ko, K. W., Ha, J. G., Park, H. J., and Kim, D. S.",
+   "title": "Evaluation of Rocking and Horizontal Behaviors for Shallow Foundation via Centrifuge Test",
+   "venue": "2016 Spring Korean Geotechnical Society Conference",
+   "detail": "Seoul, Korea, March 2016"
+  }
+ ],
+ "courses": [
+  {
+   "code": "CE.20030",
+   "title": "Introduction to Geotechnical Engineering",
+   "term": "Spring 2025",
+   "level": "Undergraduate",
+   "text": "The purpose of the course is to introduce students to Geotechnical Engineering terminology and fundamentals of soil mechanics – this course will cover topics viz: phase relationships, soil classification, compaction, effective stress of soil, fluid flow in soil, consolidation and settlement, shear strengths of soil. Adding to regular classes, this course also incorporates laboratory classes to provide students with hands-on experiences in soil mechanics. This course provides students with a firm foundation for advancing to more theoretical and applied areas in geotechnical engineering, including foundation engineering, dam engineering, soil dynamics, and geotechnical earthquake engineering.",
+   "outline": [
+    "Course Introduction, Phase Diagram",
+    "Phase Relationships, Grain Size Distribution",
+    "Index Properties – Plasticity, Soil Classification",
+    "Clay Minerals, Soil Fabric",
+    "Compaction of Soils",
+    "Field Compaction",
+    "Effective Stress",
+    "Mid-term",
+    "Hydrostatic Water in Soils, Fluid Flow in Soils – Heads, Permeability",
+    "Fluid Flow in Soils – Seepage",
+    "Fluid Flow in Soils – 2D Flow",
+    "Compressibility of Soils",
+    "Time Rate of Consolidation",
+    "Stress Distribution and Settlement in a Soil Mass",
+    "Shear Strength and Failure of Soils",
+    "Final Exam"
+   ]
+  },
+  {
+   "code": "CE.60033",
+   "title": "Advanced Soil Dynamics",
+   "term": "Fall 2025",
+   "level": "Graduate",
+   "text": "The purpose of the course is to introduce students to Soil Dynamics – this course will cover topics viz: dynamics of simple systems (Fundamentals of waves and vibrations, SDOFs), dynamic soil properties (G/Gmax and damping strain relationship), waves in infinite and bounded media, and one-dimensional site response analysis. This course provides students with a firm foundation and theoretical knowledge for geotechnical earthquake engineering.",
+   "outline": [
+    "Course Introduction, Fourier Transform",
+    "Harmonic Waves and Complex Numbers, Signal Processing (How to Sample)",
+    "Signal Processing (How to Process), SDOF System (Free Vibration)",
+    "SDOF System (Forced Vibration), Earthquake Response Spectra, Damping and Energy Losses",
+    "Modeling of Soil during Cyclic Loading (LVM, LHM, Elastoplastic Models)",
+    "Modeling of Soil during Cyclic Loading (Bilinear, Hyperbolic, Ramberg-Osgood Models, Masing Criterions); Wave Velocities, Moduli and Damping at Small Strains (Elastic Moduli and Wave Velocities)",
+    "Wave Velocities, Moduli and Damping at Small Strains (Gmax in Clays, Effect of Aging, Number of Cycles; Small Strain Field Tests)",
+    "Mid-term",
+    "Wave Velocities, Moduli and Damping at Small Strains (Small Strain Field Tests)",
+    "Wave Velocities, Moduli and Damping at Large Strains, Wave Equation and Wave Velocity",
+    "Elastic Reflection and Transmission/Refraction of Traveling Waves (Boundary Problems), Radiation Damping",
+    "Kelvin–Voigt Model in Site Response Analysis and Linear Analysis, Wave Energy",
+    "Equivalent Linear Analysis, Nonlinear Analysis",
+    "Site Response Analysis using Equivalent Linear (EQL) Method with RSseismic / Strata",
+    "Input Motion Decision, Design Code Review",
+    "Final Exam"
+   ]
+  },
+  {
+   "code": "CE.50002",
+   "title": "Advanced Geomechanics",
+   "term": "Spring 2026",
+   "level": "Graduate",
+   "text": "The purpose of this course is to introduce students to advanced soil behavior and critical state soil mechanics. Building on fundamental soil mechanics, the course examines stress- and state-dependent responses of sands and clays, including dilative and contractive behavior, drained and undrained strength, and stress paths. Through the framework of critical state soil mechanics and simple constitutive models (e.g., Mohr–Coulomb and Cam-clay), students will learn how to interpret laboratory tests, characterize soil strength and deformation, and develop a mechanistic basis for advanced geotechnical analysis and design.",
+   "outline": [
+    "Course Introduction, Phase Properties and Relationships",
+    "Fundamental Engineering Characterization of Soils, Sand-Like Soils",
+    "Clay-Like Soils – Minerals, Atterberg Limits",
+    "Mixed Soils, Effective Stress – Particle Forces",
+    "Effective Stress – Unsaturated Soils, Back to Terzaghi 1D Consolidation",
+    "Shear Strength of Soil (Cohesionless Soils, Cohesive Soils)",
+    "Elasticity and 2D to 3D Space – Stress and Strain",
+    "Mid-term",
+    "2D Stress Path – Practical Problems",
+    "3D Stress Path – Conventional Laboratory Tests",
+    "Critical State – Cohesionless Soils: State Parameters, Taylor's Equation, Dilatancy",
+    "Foundations of Plasticity, Critical State – Cohesive Soils (Cam Clay)",
+    "Cam Clay (Yield Surface) and Critical State: Volume Change in Clay, Triaxial Tests (Drained vs Undrained)",
+    "Undrained Strength of Clay with Cam Clay, Cam Clay Model Parameters",
+    "Review",
+    "Final Exam"
+   ]
+  }
+ ],
+ "teachingPhilosophy": "Even at this very moment, cutting-edge technologies and newly published research continue to expand the existing boundaries of knowledge, imposing upon us the obligations to never stop learning. It is my belief, then, that a true educator should be a fast tracker of all recent developments in their field and become a forerunner in delivering the new knowledge to their students. This requires a careful process in which the most essential information is sorted out of a superabundant supply of new knowledge, necessitating the scholar to have already mastered the fundamental rubrics and theories of the field. It is this belief that bases my teaching goal: I want to resolve the gap between existing and new research and alleviate the inconsistency between fundamental theories and practical industry approach, ultimately aiding my students to become more self-directed engineers capable of resolving novel challenges they will inevitably encounter out in the real world.",
+ "culture": {
+  "lead": "Research begins the moment we confront what \"doesn't work.\"\n\nWe do not merely focus on successful outcomes. Instead, we cultivate a culture where unsolved challenges are brought to light, and their root causes are rigorously explored through fundamentals. GEHL fosters an environment of freedom—not as a lack of order or neglect, but as systematic autonomy that supports self-directed growth through teamwork. We provide flexible yet clear guidelines that allow students to fully immerse themselves in their research and evolve independently.\n\nWe welcome students who are fueled by a passion for discovery, who ponder deeply and relentlessly, and who seek to transcend their own limits through collaborative dialogue with their colleagues.",
+  "lookingFor": [
+   {
+    "title": "Teamwork",
+    "text": "We share data, code, failures, and credit. Progress in a centrifuge lab is a team result."
+   },
+   {
+    "title": "A mechanics-oriented mindset",
+    "text": "Tools change; equilibrium, compatibility, and constitutive behavior do not. We want people who reason from mechanics first."
+   },
+   {
+    "title": "Logical communication",
+    "text": "Students who can articulate their thoughts clearly based on \"Why\" and \"How,\" while remaining flexible enough to embrace the opinions of others."
+   },
+   {
+    "title": "Persistence and resilience",
+    "text": "Tests fail, models diverge, and reviewers push back. Keep going, and learn from what broke."
+   },
+   {
+    "title": "Clear storytelling",
+    "text": "Research has to be explained to colleagues, practitioners, and the public."
+   },
+   {
+    "title": "Self-motivation",
+    "text": "Curiosity and a sense of engineering responsibility carry a project further than any schedule."
+   }
+  ],
+  "discourage": [
+   "Competitive over-calculation",
+   "Intellectual rigidity",
+   "Selective transparency and stagnant sharing",
+   "Tool-centric shortcuts",
+   "Isolated individualism"
+  ],
+  "positions": "We welcome undergraduate interns, graduate students (M.S. and Ph.D.), and postdoc researchers who are interested in geotechnical earthquake engineering and natural hazards. Character and mindset matter as much as academic record: an inquisitive spirit, persistence, respect, humility, and logical thinking. We are always open to discussing methodologies, research ideas, and emerging topics.\n\n지반지진 및 재해 연구실(GEHL)은 지반지진공학 및 자연재해에 관한 공학적 연구에 관심 있는 학부인턴/대학원생/박사후연구원을 모집합니다. GEHL은 연구자로서 순수한 열정과 지적 호기심, 그리고 공학자로서 책임감을 지닌 학생들을 환영합니다. GEHL은 지진/자연재해에 대한 의미 있는 연구로 다음 세 가지를 추구합니다. \n\n   1. 과학적/역학적 이해를 바탕으로한 지진/자연재해 문제의 메커니즘 분석\n\n   2. 미래에 발생 가능한 지진/지반공학적 위험 예측 및 해결책 제안\n\n   3. 지진/자연재해에 대한 사회기반시설물 및 도시 시스템의 안정성을 평가할 수 있는 효율적/혁신적 방법론 개발\n\nGEHL은 독창적인 방법론, 새로운 연구 아이디어, 그리고 새롭게 떠오르는 주제에 대한 논의를 환영합니다. 연구실 진학 또는 관련 분야 진로 상담을 희망하는 경우, 고길완 교수(kilwanko at kaist.ac.kr)에게 연락주시기 바랍니다.",
+  "goalsKo": [
+   "재해 발생 메커니즘 분석",
+   "미래 재해 시나리오 예측과 분석",
+   "사회기반시설 안정성 평가 기법 개발"
+  ],
+  "apply": {
+   "subject": "[GEHL] University Name – Full Name",
+   "contents": "A brief self-introduction and the specific reasons for your interest in GEHL",
+   "attachments": "CV and academic transcripts"
+  }
+ },
+ "news": [
+  {
+   "id": "n2026-12-04",
+   "date": "2026-12-04",
+   "dateLabel": "",
+   "kind": "award",
+   "who": "Kil-Wan Ko",
+   "title": "Nominated to the ISSMGE Future Leaders Committee",
+   "body": "Dr. Ko has joined the Future Leaders Committee of the International Society for Soil Mechanics and Geotechnical Engineering (ISSMGE) as the nation-nominated member for the Republic of Korea.\n\nThe Future Leaders Committee is a board-level committee of ISSMGE that identifies early- and mid-career professionals with leadership potential and supports them through mentorship, professional development, and involvement in the society's governance.",
+   "images": [
+    "/_blob/8ca143e97b8626e8a1388c5d18553457"
+   ]
+  },
+  {
+   "id": "n2026-11-17",
+   "date": "2026-11-17",
+   "dateLabel": "Nov 17–20, 2026",
+   "kind": "event",
+   "who": "GEHL",
+   "title": "37th KKHTCNN Symposium in Taipei",
+   "body": "GEHL attended the 37th KKHTCNN Symposium on Civil Engineering in Taipei, Taiwan. Hyelim presented \"Identification of Uncertainty Attribution for Liquefaction Triggering Assessment in the Pohang Region,\" Jinyong presented \"Arias Intensity-Based Cumulative Strain Energy Estimation,\" and Jaewoo presented \"Time History-Based Validation of Numerical Modeling for Dynamic Soil-Foundation-Structure Interaction.\"\n \nProf. Yu-Wei Hwang kindly gave us a lab tour and treated our whole group to a meal. Thank you, Yu-Wei! Dr. Ko also caught up with Nanda, now a professor at NUS, for the first time in a while.",
+   "images": [
+    "/_blob/5cd93cdc0ad2f65984e3726e82d1eee0",
+    "/_blob/7f814457c4e3e02ea2a072ff831cfcec",
+    "/_blob/419fe63745f99e0ca0fc73ad1cc477ca",
+    "/_blob/8ec67a2310075b76537b68aecab2386e",
+    "/_blob/1c1260bcee0710900294147973dff424",
+    "/_blob/57ad005dac76866a5cafb70611236a8f"
+   ]
+  },
+  {
+   "id": "n2026-11-13",
+   "date": "2026-11-13",
+   "dateLabel": "",
+   "kind": "lablife",
+   "who": "GEHL",
+   "title": "KAIST CEE Sports Day",
+   "body": "GEHL joined the KAIST CEE Sports Day. Our team finished in second place, Kyeongmin received the Smart Leader Award, and Changsung received the Futsal Ace Award. Congrats to both! After the games, we went to Donghaksa Temple for an after-party and enjoyed the autumn leaves.",
+   "images": [
+    "/_blob/bf000ae03a5c66f53031a843f6fe325d",
+    "/_blob/e0a64cab219233aa1b42d765916dbd25"
+   ]
+  },
+  {
+   "id": "n2026-11-12",
+   "date": "2026-11-12",
+   "dateLabel": "",
+   "kind": "publication",
+   "who": "Kil-Wan Ko",
+   "title": "New paper in the International Journal of Physical Modelling in Geotechnics",
+   "body": "New paper \"Scaling effects of g-level and fluid viscosity on flow velocity through transverse cracks in embankments\" published in the International Journal of Physical Modelling in Geotechnics, with collaborators at UC Davis, Auburn University, and the California Department of Water Resources. Centrifuge tests at 1 g, 20 g, and 40 g with 1, 7, and 40 cPs fluids show that flow velocity through an embankment crack follows Froude number scaling, increasing with the square root of the g-level. As long as the flow remains turbulent, velocity in the model matches the prototype, so viscous fluid is not recommended for centrifuge modelling of free-surface flow problems such as concentrated leak erosion.",
+   "images": [
+    "/_blob/a017fe24a576799bc5e0c2699b720dd9"
+   ]
+  },
+  {
+   "id": "n2026-11-06",
+   "date": "2026-11-06",
+   "dateLabel": "",
+   "kind": "lablife",
+   "who": "GEHL",
+   "title": "Lab dinner, long overdue",
+   "body": "After a busy stretch of research, GEHL sat down together for dinner to catch up. Lamb was on the menu and the beer was cold.",
+   "images": [
+    "/_blob/a755ad05aac7facf41cd9732eecd6928"
+   ]
+  },
+  {
+   "id": "n2026-10-20",
+   "date": "2026-10-20",
+   "dateLabel": "",
+   "kind": "visit",
+   "who": "GEHL",
+   "title": "GS E&C visited the KAIST Centrifuge Center",
+   "body": "GS ENC visited KOCED centrifuge center and we gave a tour for them.",
+   "images": [
+    "/_blob/7892ae3d7285e82f6d061f64c61d3b3a",
+    "/_blob/d011c6c6a42b836d80280eac3af4218c"
+   ]
+  },
+  {
+   "id": "n2026-09-29",
+   "date": "2026-09-29",
+   "dateLabel": "",
+   "kind": "award",
+   "who": "Jinyong Kim and Gunhak Kim",
+   "title": "Two awards at the 2026 KGS Fall Conference",
+   "body": "Jinyong received the Best Oral Presentation Award for his presentation, “Arias Intensity-Based Damping Ratio Estimation and Experimental Validation,” and Gunhak received the Outstanding Poster Award for his poster, “SH-Wave Transfer Function for Topographic Amplification.”",
+   "images": [
+    "/_blob/33893ff42327461df7630c6702ad57e7",
+    "/_blob/19b9d1a810ea151e78a4cf95246d2395"
+   ]
+  },
+  {
+   "id": "n2026-09-24",
+   "date": "2026-09-24",
+   "dateLabel": "",
+   "kind": "publication",
+   "who": "Kil-Wan Ko",
+   "title": "New paper in Soil Dynamics and Earthquake Engineering",
+   "body": "New paper \"A Probabilistic Energy-Based Framework for Performance-Based Liquefaction Hazard Assessment: From Triggering to Consequence\" published in Soil Dynamics and Earthquake Engineering. This study connects liquefaction triggering assessment with ground settlement estimation within a unified probabilistic framework, helping translate seismic hazard into measurable performance outcomes.",
+   "images": [
+    "/_blob/e596d677cd438fd1f1386e698f6e0c0d"
+   ]
+  },
+  {
+   "id": "n2026-09-17",
+   "date": "2026-09-17",
+   "dateLabel": "Sep 17–18, 2026",
+   "kind": "event",
+   "who": "GEHL",
+   "title": "2026 KGS Fall Conference",
+   "body": "GEHL attended 2026 KGS Fall. Jinyong gave an oral presentation with the title of \"Arias Intensity-Based Damping Ratio Estimation and Experimental Validation.\" Gunhak and Hyelim did poster presentation with the title of \"SH-Wave Transfer Function for Topographic Amplification,\" and \"Seismological Model for RVT-Based Input Motion Simulation and Application to Liquefaction Evaluation.\" We also had a fun time with GeoKAIST members!",
+   "images": [
+    "/_blob/20b9da52d3be238f18f93ca024244812",
+    "/_blob/c8b8d2e791f36e9f8e13ab27632438f0",
+    "/_blob/92b6f86f47a004f49fc0ac2b5dc6ece8",
+    "/_blob/b6c9f0d591151a0813fd816ca12ae3d5",
+    "/_blob/c8a1b412da7808fdd62bbac280503e72",
+    "/_blob/0b711000090de7c1e606a77775638091",
+    "/_blob/da8ff5acc044c898499368923bbdca80",
+    "/_blob/6ebec3ff672879fb382c96af2d264044",
+    "img/news/n2026-09-17-01.jpg"
+   ]
+  },
+  {
+   "id": "n2026-09-09",
+   "date": "2026-09-09",
+   "dateLabel": "",
+   "kind": "lablife",
+   "who": "GEHL",
+   "title": "Group dinner at Vesta",
+   "body": "",
+   "images": [
+    "/_blob/4fcbc2a522f478e5396807a8b8c838e0"
+   ]
+  },
+  {
+   "id": "n2026-08-28",
+   "date": "2026-08-28",
+   "dateLabel": "",
+   "kind": "visit",
+   "who": "GEHL",
+   "title": "ADD visited the KAIST Centrifuge Center",
+   "body": "The Agency for Defense Development visited our centrifuge center. Dr. Ko introduced the center and the principles of centrifuge modeling, followed by a discussion on potential research collaboration. Thank you for visiting us!",
+   "images": [
+    "/_blob/a2e6bc827a073401e3458c44dc6a1ed1",
+    "/_blob/f225a8e0d14b3ed6fdbb599b083683f0",
+    "/_blob/956a6d307b694e0e6becd12fefdb7796",
+    "img/news/n2026-08-28-01.jpg"
+   ]
+  },
+  {
+   "id": "n2026-08-26",
+   "date": "2026-08-26",
+   "dateLabel": "Aug 26–28, 2026",
+   "kind": "lablife",
+   "who": "GEHL",
+   "title": "2026 GEHL Summer MT in Muju",
+   "body": "",
+   "images": [
+    "img/news/n2026-08-26-01.jpg",
+    "img/news/n2026-08-26-02.jpg",
+    "img/news/n2026-08-26-03.jpg",
+    "img/news/n2026-08-26-04.jpg",
+    "img/news/n2026-08-26-05.jpg",
+    "img/news/n2026-08-26-06.jpg",
+    "img/news/n2026-08-26-07.jpg",
+    "img/news/n2026-08-26-08.jpg"
+   ]
+  },
+  {
+   "id": "n2026-08-25",
+   "date": "2026-08-25",
+   "kind": "lablife",
+   "who": "GEHL",
+   "title": "End of the summer study program",
+   "body": "GEHL completed its seven-week summer study program! We divided into three groups, each focusing on PM4Sand, MASW, and Uncertainty Quantification. All members actively participated throughout the program and successfully achieved the goals they had set. It was a productive summer, and we are proud of our team!\n\nHere are some reflections shared by our members during the wrap-up party.\n\n서해원: 예습할 자료가 있었으면 좋았겠다\n\n이민성: 멘탈케어\n\n박혜림: 주제 수가 적었으면 좋겠다\n\n임창성: Topic이 순환되지 않고, 완전히 다른 주제를 찾아보는건 어떤지\n\n김군학: UQ진도를 잘 계획해주면 좋겠다\n\n정주연: 일정조율 (타연구실)\n\n김진용: 삼축 주제 추가/시기가 안맞으면 너무 힘들듯\n\n강재우: Traditional한 다른 주제/ 스터디 요일 다른요일로\n\n서환우: MASW만 집중했으면? 더 깊이있게 할 수 있었을 듯/ 다음 주제는 새로운주제\n\n최동형: 지오카 레벨은 어려울듯/심화팀, 베이지틱 나누는 것도 좋을듯, 실내실험 스터디",
+   "images": [
+    "img/news/n2026-08-25-01.jpg",
+    "img/news/n2026-08-25-02.jpg",
+    "img/news/n2026-08-25-03.jpg",
+    "img/news/n2026-08-25-04.jpg",
+    "img/news/n2026-08-25-05.jpg",
+    "img/news/n2026-08-25-06.jpg"
+   ]
+  },
+  {
+   "id": "n2026-07-10",
+   "date": "2026-07-10",
+   "kind": "award",
+   "who": "Kil-Wan Ko",
+   "title": "Joined the Editorial Board of IJPMG",
+   "body": "I am pleased to share that I have joined the Editorial Board of the International Journal of Physical Modelling in Geotechnics.\n\nIJPMG is an international journal associated with Technical Committee TC104 of the International Society for Soil Mechanics and Geotechnical Engineering (ISSMGE). The journal focuses on research in physical modeling in geotechnical engineering, including centrifuge modeling, 1g modeling, and shaking table testing.\n\nAs physical modelling has been an important part of my research, I look forward to contributing to the journal and supporting high-quality research in this field.",
+   "images": [
+    "img/news/n2026-07-10-01.jpg",
+    "img/news/n2026-07-10-02.jpg"
+   ]
+  },
+  {
+   "id": "n2026-07-09",
+   "date": "2026-07-09",
+   "kind": "visit",
+   "who": "GEHL",
+   "title": "Welcoming Zayed University leadership",
+   "body": "It was a pleasure to welcome the President and Vice President of Zayed University to the Department of Civil and Environmental Engineering at KAIST.\n\nDuring their visit, we had a productive discussion on potential research collaboration and future academic exchange between our institutions. We also had the opportunity to introduce our research activities and provide a tour of the KOCED Geotechnical Centrifuge Center, where we shared our experimental capabilities for geotechnical and earthquake engineering research.",
+   "images": [
+    "img/news/n2026-07-09-01.jpg",
+    "img/news/n2026-07-09-02.jpg",
+    "img/news/n2026-07-09-03.jpg"
+   ]
+  },
+  {
+   "id": "n2026-07-06",
+   "date": "2026-07-06",
+   "kind": "welcome",
+   "who": "GEHL",
+   "title": "Welcome new members",
+   "body": "We are happy to welcome Dr. Seo and Changsung Yim to GEHL. We have also launched a group study to make this summer both productive and meaningful.",
+   "images": [
+    "img/news/n2026-07-06-01.jpg"
+   ]
+  },
+  {
+   "id": "n2026-07-03",
+   "date": "2026-07-03",
+   "kind": "visit",
+   "who": "GEHL",
+   "title": "Meeting with Professor Onder Cetin",
+   "body": "It was a great pleasure to meet and have dinner with Professor Onder Cetin. We discussed many interesting fundamentals of liquefaction, particularly how liquefaction can be interpreted from a strain-based perspective.",
+   "images": [
+    "img/news/n2026-07-03-01.jpg"
+   ]
+  },
+  {
+   "id": "n2026-07-01a",
+   "date": "2026-07-01",
+   "dateLabel": "",
+   "kind": "welcome",
+   "who": "Hwanwoo Seo",
+   "title": "Dr. Hwanwoo Seo joined GEHL",
+   "body": "Dr. Seo joined the lab as a postdoctoral researcher.",
+   "images": [
+    "/_blob/39342bf45336b0e77ecb1b3536407b18"
+   ]
+  },
+  {
+   "id": "n2026-07-01b",
+   "date": "2026-07-01",
+   "dateLabel": "",
+   "kind": "award",
+   "who": "Hyelim Park",
+   "title": "Presidential Science Scholarship - Hyelim Park",
+   "body": "Undergraduate researcher Hyelim Park was selected for the Presidential Science Scholarship. Huge Congrats!",
+   "images": [
+    "/_blob/c09efbc48eb72bff4e5915d29c7e8b35",
+    "/_blob/9165b12acfa56d4d74967c2b4aa5824f"
+   ]
+  },
+  {
+   "id": "n2026-06-29",
+   "date": "2026-06-29",
+   "kind": "talk",
+   "who": "Kil-Wan Ko",
+   "title": "Invited seminar at the IAEA",
+   "body": "It was great to give a presentation at IAEA meeting. The meeting was for External Events Safety Section (EEES) of IAEA. I gave a talk about how to identify the timing of liquefaction using ground motion records.",
+   "images": [
+    "img/news/n2026-06-29-01.jpg",
+    "img/news/n2026-06-29-02.jpg",
+    "img/news/n2026-06-29-03.jpg",
+    "img/news/n2026-06-29-04.jpg"
+   ]
+  },
+  {
+   "id": "n2026-06-15",
+   "date": "2026-06-15",
+   "dateLabel": "Jun 15–19, 2026",
+   "kind": "talk",
+   "who": "Kil-Wan Ko",
+   "title": "ICSMGE 2026 in Vienna",
+   "body": "It was great to catch up with friends and colleagues at ICSMGE. I also gave a presentation entitled \"Crack Propagation Mechanisms in Dams and Levees Caused by Vertical Offsets in the Foundation\" at the TC210 Committee Meeting. This work is a collaborative research effort involving UC Davis, Auburn University, and the California Department of Water Resources (DWR). Terzaghi Archive tour in TU Wien was so impressive!",
+   "images": [
+    "img/news/n2026-06-15-01.jpg",
+    "img/news/n2026-06-15-02.jpg",
+    "img/news/n2026-06-15-03.jpg",
+    "img/news/n2026-06-15-04.jpg",
+    "img/news/n2026-06-15-05.jpg",
+    "img/news/n2026-06-15-06.jpg",
+    "img/news/n2026-06-15-07.jpg",
+    "img/news/n2026-06-15-08.jpg",
+    "img/news/n2026-06-15-09.jpg",
+    "img/news/n2026-06-15-10.jpg"
+   ]
+  },
+  {
+   "id": "n2026-06-08",
+   "date": "2026-06-08",
+   "dateLabel": "Jun 8–12, 2026",
+   "kind": "talk",
+   "who": "Kil-Wan Ko",
+   "title": "ICPMG 2026 in Zurich",
+   "body": "It was great to catch up with friends and colleagues at ICPMG. I also had the opportunity to chair a session on onshore and offshore foundations. In addition, Mark gave a presentation on the scaling laws for fluids in centrifuge modeling, a topic we have worked on together.",
+   "images": [
+    "img/news/n2026-06-08-01.jpg",
+    "img/news/n2026-06-08-02.jpg",
+    "img/news/n2026-06-08-03.jpg",
+    "img/news/n2026-06-08-04.jpg",
+    "img/news/n2026-06-08-05.jpg",
+    "img/news/n2026-06-08-06.jpg",
+    "img/news/n2026-06-08-07.jpg",
+    "img/news/n2026-06-08-08.jpg",
+    "img/news/n2026-06-08-09.jpg",
+    "img/news/n2026-06-08-10.jpg"
+   ]
+  },
+  {
+   "id": "n2026-05-15",
+   "date": "2026-05-15",
+   "kind": "lablife",
+   "who": "GEHL",
+   "title": "Teacher's Day",
+   "body": "Grateful for working with such wonderful students. Thank you!",
+   "images": [
+    "img/news/n2026-05-15-01.jpg"
+   ]
+  },
+  {
+   "id": "n2026-04-29",
+   "date": "2026-04-29",
+   "dateLabel": "Apr 29 – May 6, 2026",
+   "kind": "event",
+   "who": "GEHL",
+   "title": "InnoCORE USA",
+   "body": "",
+   "images": [
+    "img/news/n2026-04-29-01.jpg",
+    "img/news/n2026-04-29-02.jpg",
+    "img/news/n2026-04-29-03.jpg",
+    "img/news/n2026-04-29-04.jpg",
+    "img/news/n2026-04-29-05.jpg",
+    "img/news/n2026-04-29-06.jpg",
+    "img/news/n2026-04-29-07.jpg",
+    "img/news/n2026-04-29-08.jpg",
+    "img/news/n2026-04-29-09.jpg",
+    "img/news/n2026-04-29-10.jpg"
+   ]
+  },
+  {
+   "id": "n2026-04-10",
+   "date": "2026-04-10",
+   "kind": "lablife",
+   "who": "GEHL",
+   "title": "Spring party",
+   "body": "",
+   "images": [
+    "img/news/n2026-04-10-01.jpg",
+    "img/news/n2026-04-10-02.jpg",
+    "img/news/n2026-04-10-03.jpg",
+    "img/news/n2026-04-10-04.jpg",
+    "img/news/n2026-04-10-05.jpg",
+    "img/news/n2026-04-10-06.jpg",
+    "img/news/n2026-04-10-07.jpg",
+    "img/news/n2026-04-10-08.jpg",
+    "img/news/n2026-04-10-09.jpg"
+   ]
+  },
+  {
+   "id": "n2026-04-02",
+   "date": "2026-04-02",
+   "kind": "lablife",
+   "who": "GEHL",
+   "title": "Spring has arrived at KAIST",
+   "body": "The cherry blossoms are in full bloom here at KAIST! We celebrated the season with our traditional Strawberry Party.",
+   "images": [
+    "img/news/n2026-04-02-01.jpg",
+    "img/news/n2026-04-02-02.jpg",
+    "img/news/n2026-04-02-03.jpg"
+   ]
+  },
+  {
+   "id": "n2026-03-31",
+   "date": "2026-03-31",
+   "kind": "visit",
+   "who": "GEHL",
+   "title": "Professor David Frost (Georgia Tech) at KAIST",
+   "body": "It was a great pleasure to host Professor David Frost from Georgia Tech at KAIST. Professor Frost gave a talk 'Transitioning Bio-Geo-Ideas from Research to Practice' to GeoKAIST group. We had a productive day touring KAIST centrifuge center and discussing the future of geotechnics. He also met with our students aspiring to study abroad to provide valuable advice and encouragement.",
+   "images": [
+    "img/news/n2026-03-31-01.jpg",
+    "img/news/n2026-03-31-02.jpg",
+    "img/news/n2026-03-31-03.jpg",
+    "img/news/n2026-03-31-04.jpg"
+   ]
+  },
+  {
+   "id": "n2026-03-27",
+   "date": "2026-03-27",
+   "dateLabel": "Mar 27–28, 2026",
+   "kind": "event",
+   "who": "GEHL",
+   "title": "2026 KGS Spring Conference",
+   "body": "GEHL members attended the Korean Geotechnical Society spring conference.",
+   "images": [
+    "img/news/n2026-03-27-01.jpg",
+    "img/news/n2026-03-27-02.jpg",
+    "img/news/n2026-03-27-03.jpg",
+    "img/news/n2026-03-27-04.jpg"
+   ]
+  },
+  {
+   "id": "n2026-03-19",
+   "date": "2026-03-19",
+   "dateLabel": "Mar 19–20, 2026",
+   "kind": "talk",
+   "who": "GEHL",
+   "title": "2026 EESK Spring Conference",
+   "body": "Dr. Ko, Dr. Choi, and Jaewoo attended 2026 Spring Earthquake Engineering Society of Korea Conference. Dr. Choi presented \"Energy-Based Liquefaction Evaluation using Field Vibroseis Shaking.\"",
+   "images": [
+    "img/news/n2026-03-19-01.jpg",
+    "img/news/n2026-03-19-02.jpg"
+   ]
+  },
+  {
+   "id": "n2026-03-06",
+   "date": "2026-03-06",
+   "kind": "award",
+   "who": "Kil-Wan Ko",
+   "title": "CEE Teaching Excellence Award",
+   "body": "Dr. Ko has been awarded the CEE Teaching Excellence Award from the Department of Civil and Environmental Engineering at KAIST",
+   "images": [
+    "img/news/n2026-03-06-01.jpg",
+    "img/news/n2026-03-06-02.jpg",
+    "/_blob/b599a4410b31055c742fa622269e02e9"
+   ]
+  },
+  {
+   "id": "n2026-03-04",
+   "date": "2026-03-04",
+   "kind": "lablife",
+   "who": "GEHL",
+   "title": "Welcoming the Spring 2026 semester",
+   "body": "We celebrated the beginning of our spring semester today. Good luck to everyone starting their new classes!",
+   "images": [
+    "img/news/n2026-03-04-01.jpg",
+    "img/news/n2026-03-04-02.jpg"
+   ]
+  },
+  {
+   "id": "n2026-03-01",
+   "date": "2026-03-01",
+   "dateLabel": "",
+   "kind": "welcome",
+   "who": "Gunhak Kim, Jinyong Kim, and Changsung Yim",
+   "title": "Three new members joined GEHL",
+   "body": "Gunhak Kim, Jinyong Kim, and Changsung Yim joined the lab.",
+   "images": [
+    "/_blob/12bd980ac1542f86920453779ec42a39"
+   ]
+  },
+  {
+   "id": "n2026-02-28",
+   "date": "2026-02-28",
+   "dateLabel": "",
+   "kind": "award",
+   "who": "Dong-Hyeong Choi",
+   "title": "Sejong Science Fellowship",
+   "body": "Dr. Choi received the Sejong Science Fellowship for five years.",
+   "images": [
+    "/_blob/4f84810a10dad7b9012947f17cb70aeb"
+   ]
+  },
+  {
+   "id": "n2026-02-20",
+   "date": "2026-02-20",
+   "kind": "award",
+   "who": "Dong-Hyeong Choi and Jinyong Kim",
+   "title": "Ph.D. and M.S. graduation",
+   "body": "Huge congratulations to Dr. Dong-Hyeong Choi and Jinyong Kim, who officially received their Ph.D. and Master’s degrees today. We are incredibly proud of your hard work and dedication. Congratulations to you both!",
+   "images": [
+    "img/news/n2026-02-20-01.jpg",
+    "img/news/n2026-02-20-02.jpg",
+    "img/news/n2026-02-20-03.jpg",
+    "img/news/n2026-02-20-04.jpg",
+    "img/news/n2026-02-20-05.jpg",
+    "img/news/n2026-02-20-06.jpg"
+   ]
+  },
+  {
+   "id": "n2026-02-13",
+   "date": "2026-02-13",
+   "kind": "talk",
+   "who": "Hyelim Park and Kyeongmin Noh",
+   "title": "Winter research talk",
+   "body": "GEHL’s undergraduate students, Hyelim and Kyungmin, gave a talk on random vibration theory and its application to site response analysis. After working on the topic for two months, they presented their work to our lab members.",
+   "images": [
+    "img/news/n2026-02-13-01.jpg",
+    "img/news/n2026-02-13-02.jpg",
+    "img/news/n2026-02-13-03.jpg"
+   ]
+  },
+  {
+   "id": "n2026-02-11",
+   "date": "2026-02-11",
+   "dateLabel": "",
+   "kind": "publication",
+   "who": "Kil-Wan Ko",
+   "title": "Keynote paper in the Indian Geotechnical Journal",
+   "body": "\"Energy-Based Methods for Seismic Soil Liquefaction: Past, Present, and Future,\" a keynote paper of the Indian Geotechnical Conference 2025, was published in the Indian Geotechnical Journal.",
+   "images": [
+    "/_blob/f4b94a572546754a69d1fc744c09576d"
+   ]
+  },
+  {
+   "id": "n2026-01-26",
+   "date": "2026-01-26",
+   "kind": "lablife",
+   "who": "GEHL",
+   "title": "Cleaning day",
+   "body": "Our centrifuge center just got a deep clean. With the sensor room, model display, and visiting room fully reorganized, we’re ready to work!",
+   "images": [
+    "img/news/n2026-01-26-01.jpg",
+    "img/news/n2026-01-26-02.jpg",
+    "img/news/n2026-01-26-03.jpg",
+    "img/news/n2026-01-26-04.jpg",
+    "img/news/n2026-01-26-05.jpg",
+    "img/news/n2026-01-26-06.jpg",
+    "img/news/n2026-01-26-07.jpg",
+    "img/news/n2026-01-26-08.jpg"
+   ]
+  },
+  {
+   "id": "n2026-01-09",
+   "date": "2026-01-09",
+   "kind": "award",
+   "who": "Kil-Wan Ko",
+   "title": "2025 KSCE Young Researcher Award",
+   "body": "Dr. Kil-Wan Ko has been awarded the 2025 Young Researcher Award by the Korean Society of Civil Engineers (KSCE). The KSCE recognized Dr. Ko's research achievements, including his paper, 'Performance Evaluation of Sieve and Curtain Pluviators for Reconstituted Sand Specimen in Model Box.'",
+   "images": [
+    "img/news/n2026-01-09-01.jpg",
+    "img/news/n2026-01-09-02.jpg",
+    "img/news/n2026-01-09-03.jpg",
+    "img/news/n2026-01-09-04.jpg"
+   ]
+  },
+  {
+   "id": "n2026-01-02",
+   "date": "2026-01-02",
+   "kind": "visit",
+   "who": "GEHL",
+   "title": "Dinner with Prof. Amalesh Jana",
+   "body": "Dinner with Prof. Amalesh Jana from Montana State University. We had a nice dinner in San Jose and discussed our collaborative research on the field applicability of energy-based soil liquefaction assessment.",
+   "images": [
+    "img/news/n2026-01-02-01.jpg",
+    "img/news/n2026-01-02-02.jpg"
+   ]
+  },
+  {
+   "id": "n2025-12-18",
+   "date": "2025-12-18",
+   "kind": "talk",
+   "who": "Kil-Wan Ko",
+   "title": "Invited seminar for the KGS Dams & Levees Technical Committee",
+   "body": "Dr. Ko gave a talk at KGS Dams & Levees Technical Committees invited seminar- \"Risk Assessment of Concentrated Leak Erosion in Dams and Levees – RMC toolbox and Centrifuge Tests.\"",
+   "images": [
+    "img/news/n2025-12-18-01.jpg",
+    "img/news/n2025-12-18-02.jpg"
+   ]
+  },
+  {
+   "id": "n2025-12-16",
+   "date": "2025-12-16",
+   "dateLabel": "",
+   "kind": "award",
+   "who": "Hyelim Park",
+   "title": "Selected for the 2026 KAIST Long-Term URP Program - Hyelim Park",
+   "body": "Hyelim was selected for KAIST's 2026 Long-Term Undergraduate Research Program (Creative Research) for a year-long project, \"Probabilistic Liquefaction Hazard Assessment for Pohang Region under Future Earthquake Scenarios.\"",
+   "images": [
+    "/_blob/b91b7447a08a2d0c2e47453b6b98d8ba"
+   ]
+  },
+  {
+   "id": "n2025-12-08",
+   "date": "2025-12-08",
+   "dateLabel": "Dec 8–10, 2025",
+   "kind": "talk",
+   "who": "Kil-Wan Ko",
+   "title": "KAIST–NYU Abu Dhabi Joint Workshop",
+   "body": "Dr. Ko gave a talk at NYU AD with a topic of \"KAIST Geo-Centrifuge Testing Center.\" Also KAIST CEE faculties had a meeting with Dubai Municipality to discuss collaboration.",
+   "images": [
+    "img/news/n2025-12-08-01.jpg",
+    "img/news/n2025-12-08-02.jpg",
+    "img/news/n2025-12-08-03.jpg"
+   ]
+  },
+  {
+   "id": "n2025-12-01",
+   "date": "2025-12-01",
+   "kind": "talk",
+   "who": "Kil-Wan Ko",
+   "title": "Invited seminar at UNIST",
+   "body": "Dr. Ko gave a talk at UNIST with a topic of \"Geotechnical Centrifuge Modeling and Energy-Based Soil Liquefaction Evaluation.\"",
+   "images": [
+    "img/news/n2025-12-01-01.jpg"
+   ]
+  },
+  {
+   "id": "n2025-11-12",
+   "date": "2025-11-12",
+   "kind": "talk",
+   "who": "Kil-Wan Ko",
+   "title": "Korea National Railway & KAIST Joint Workshop",
+   "body": "\"Geotechnical Earthquake Engineering Research using Centrifuge Tests.\"",
+   "images": []
+  },
+  {
+   "id": "n2025-11-06",
+   "date": "2025-11-06",
+   "kind": "lablife",
+   "who": "GEHL",
+   "title": "Fall welcome walk at Donghaksa",
+   "body": "We took a walk at Donghaksa Temple under the beautiful sunshine!",
+   "images": [
+    "img/news/n2025-11-06-01.jpg",
+    "img/news/n2025-11-06-02.jpg"
+   ]
+  },
+  {
+   "id": "n2025-10-30",
+   "date": "2025-10-30",
+   "dateLabel": "Oct 30–31, 2025",
+   "kind": "event",
+   "who": "GEHL",
+   "title": "Open KAIST and Hello KAIST",
+   "body": "We gave our lab tours for kids and people from outside of the campus in Open KAIST and for incoming undergraduate students in Hello KAIST.\n\n201 people during Open KAIST and 11 students during Hello KAIST visited our lab",
+   "images": [
+    "img/news/n2025-10-30-01.jpg",
+    "img/news/n2025-10-30-02.jpg",
+    "img/news/n2025-10-30-03.jpg",
+    "img/news/n2025-10-30-04.jpg",
+    "img/news/n2025-10-30-05.jpg"
+   ]
+  },
+  {
+   "id": "n2025-09-29",
+   "date": "2025-09-29",
+   "dateLabel": "",
+   "kind": "talk",
+   "who": "Kil-Wan Ko",
+   "title": "K-water and KGS Dams & Levees invited seminar",
+   "body": "\"Centrifuge Modeling for Crack Propagation and Concentrated Leak Erosion Mechanisms in Dams and Levees.\"",
+   "images": [
+    "/_blob/cfe1862bc1e79308a05db3cf412d801f"
+   ]
+  },
+  {
+   "id": "n2025-09-25",
+   "date": "2025-09-25",
+   "kind": "talk",
+   "who": "Kil-Wan Ko",
+   "title": "KGS invited seminar and KOCED Centrifuge Center tour",
+   "body": "We invited participants to tour the KOCED Centrifuge Center prior to the KGS seminar. The tour was introduced by Dr. Choi, who presented an overview of our center. Following the tour, an Invited Seminar was held, featuring talks by Dr. Tessari (RPI), Dr. Han (KICT), and Dr. Ko (KAIST).",
+   "images": [
+    "img/news/n2025-09-25-01.jpg",
+    "img/news/n2025-09-25-02.jpg",
+    "img/news/n2025-09-25-03.jpg",
+    "img/news/n2025-09-25-04.jpg",
+    "img/news/n2025-09-25-05.jpg"
+   ]
+  },
+  {
+   "id": "n2025-09-18",
+   "date": "2025-09-18",
+   "kind": "lablife",
+   "who": "GEHL",
+   "title": "GeoKAIST gathering",
+   "body": "",
+   "images": [
+    "img/news/n2025-09-18-01.jpg"
+   ]
+  },
+  {
+   "id": "n2025-09-01",
+   "date": "2025-09-01",
+   "dateLabel": "",
+   "kind": "welcome",
+   "who": "Dong-Hyeong Choi",
+   "title": "Dr. Dong-Hyeong Choi joined GEHL",
+   "body": "",
+   "images": [
+    "/_blob/16948de07f56e24d420ba10e3d48eb1d"
+   ]
+  },
+  {
+   "id": "n2025-08-19",
+   "date": "2025-08-19",
+   "kind": "award",
+   "who": "Kil-Wan Ko",
+   "title": "Dam Safety Subcommittee, KNCOLD",
+   "body": "Dr. Ko became a committee member of the Dam Safety Subcommittee in KNCOLD",
+   "images": [
+    "img/news/n2025-08-19-01.jpg"
+   ]
+  },
+  {
+   "id": "n2025-08-04",
+   "date": "2025-08-04",
+   "dateLabel": "Aug 4–16, 2025",
+   "kind": "event",
+   "who": "GEHL",
+   "title": "Collaborative centrifuge tests at UC Davis",
+   "body": "We ran the centrifuge with Jason DeJong, Mark Bancroft, and Dan Wilson. Had a lot of fun with Davis friends and researchers",
+   "images": [
+    "img/news/n2025-08-04-01.jpg",
+    "img/news/n2025-08-04-02.jpg",
+    "img/news/n2025-08-04-03.jpg",
+    "img/news/n2025-08-04-04.jpg",
+    "img/news/n2025-08-04-05.jpg",
+    "img/news/n2025-08-04-06.jpg"
+   ]
+  },
+  {
+   "id": "n2025-07-29",
+   "date": "2025-07-29",
+   "dateLabel": "Jul 29 – Aug 1, 2025",
+   "kind": "event",
+   "who": "GEHL",
+   "title": "Research meeting at UC Berkeley",
+   "body": "Discussion with Dr. Chen to explore collaborative research",
+   "images": [
+    "img/news/n2025-07-29-01.jpg",
+    "img/news/n2025-07-29-02.jpg",
+    "img/news/n2025-07-29-03.jpg",
+    "img/news/n2025-07-29-04.jpg"
+   ]
+  },
+  {
+   "id": "n2025-07-25",
+   "date": "2025-07-25",
+   "kind": "visit",
+   "who": "GEHL",
+   "title": "KEPRI visited the KOCED Centrifuge Center",
+   "body": "",
+   "images": [
+    "img/news/n2025-07-25-01.jpg"
+   ]
+  },
+  {
+   "id": "n2025-07-17",
+   "date": "2025-07-17",
+   "kind": "lablife",
+   "who": "GEHL",
+   "title": "The first group dinner",
+   "body": "We had our first group dinner!",
+   "images": [
+    "img/news/n2025-07-17-01.jpg"
+   ]
+  },
+  {
+   "id": "n2025-07-14",
+   "date": "2025-07-14",
+   "kind": "talk",
+   "who": "Kil-Wan Ko",
+   "title": "Seminar at Pukyong National University",
+   "body": "With Prof. Jongchan Kim and Prof. Yeong-Man Kwon's research group",
+   "images": [
+    "img/news/n2025-07-14-01.jpg"
+   ]
+  },
+  {
+   "id": "n2025-07-08",
+   "date": "2025-07-08",
+   "dateLabel": "",
+   "kind": "welcome",
+   "who": "Jaewoo Kang",
+   "title": "Jaewoo Kang joined GEHL",
+   "body": "Jaewoo joined the lab for his Ph.D. study.",
+   "images": [
+    "/_blob/e05329a7e8ec87c6a6b9f4cb35f1c8c8"
+   ]
+  },
+  {
+   "id": "n2025-07-07",
+   "date": "2025-07-07",
+   "kind": "welcome",
+   "who": "Tiffany Lim",
+   "title": "Summer intern from NTU Singapore",
+   "body": "Tiffany Lim joined GEHL for a summer internship.",
+   "images": []
+  },
+  {
+   "id": "n2025-06-24",
+   "date": "2025-06-24",
+   "kind": "visit",
+   "who": "GEHL",
+   "title": "Hong Kong PolyU visited the KOCED Centrifuge Center",
+   "body": "",
+   "images": [
+    "img/news/n2025-06-24-01.jpg",
+    "img/news/n2025-06-24-02.jpg",
+    "img/news/n2025-06-24-03.jpg"
+   ]
+  },
+  {
+   "id": "n2025-06-24b",
+   "date": "2025-06-24",
+   "dateLabel": "",
+   "kind": "lablife",
+   "who": "GEHL",
+   "title": "Dinner with the Centrifuge Center staff",
+   "body": "",
+   "images": [
+    "img/news/n2025-06-24b-01.jpg"
+   ]
+  },
+  {
+   "id": "n2025-06-16",
+   "date": "2025-06-16",
+   "kind": "welcome",
+   "who": "Hyelim Park, Sungwoo Joo, and Sumin Cha",
+   "title": "Three undergraduate researchers joined GEHL",
+   "body": "Hyelim Park, Sungwoo Joo, and Sumin Cha started individual research projects.",
+   "images": []
+  },
+  {
+   "id": "n2025-05-15",
+   "date": "2025-05-15",
+   "kind": "lablife",
+   "who": "GEHL",
+   "title": "Teacher's Day with the CE230 TAs and Dr. Kim (KAERI)",
+   "body": "With CE230 Class TAs and Dr. Kim from KAERI on Teacher's Day",
+   "images": [
+    "img/news/n2025-05-15-01.jpg"
+   ]
+  },
+  {
+   "id": "n2025-04-11",
+   "date": "2025-04-11",
+   "kind": "talk",
+   "who": "Kil-Wan Ko",
+   "title": "Talk at Hyundai Engineering & Construction",
+   "body": "\"Centrifuge Modeling of Disconnected Piled Raft (DPR): Static and Dynamic.\"",
+   "images": []
+  },
+  {
+   "id": "n2025-04-02",
+   "date": "2025-04-02",
+   "kind": "award",
+   "who": "Kil-Wan Ko",
+   "title": "ASCE Editor's Choice",
+   "body": "\"Estimation of Timing of Liquefaction using Spectral Energy Ratio\" has been selected as Editor's Choice from ASCE, Journal of Geotechnical and Geoenvironmental Engineering!",
+   "images": [
+    "img/news/n2025-04-02-01.jpg"
+   ]
+  },
+  {
+   "id": "n2025-04-01",
+   "date": "2025-04-01",
+   "dateLabel": "",
+   "kind": "publication",
+   "who": "Kil-Wan Ko",
+   "title": "New paper in the ASCE Journal of Geotechnical and Geoenvironmental Engineering",
+   "body": "\"Estimation of Timing of Liquefaction using Spectral Energy Ratio\" was published.",
+   "images": [
+    "/_blob/68552b7b9955d90f476695d20aed0acd"
+   ]
+  },
+  {
+   "id": "n2025-03-27",
+   "date": "2025-03-27",
+   "dateLabel": "Mar 27–28, 2025",
+   "kind": "event",
+   "who": "GEHL",
+   "title": "2025 KGS Spring Conference",
+   "body": "With Professor Yeong-Man Kwon at Pukyong National University",
+   "images": [
+    "img/news/n2025-03-27-01.jpg"
+   ]
+  },
+  {
+   "id": "n2025-03-05",
+   "date": "2025-03-05",
+   "kind": "talk",
+   "who": "Kil-Wan Ko",
+   "title": "GeoKAIST Seminar",
+   "body": "\"Reconceptualization of Soil Liquefaction Assessment: Energy-Based Approach.\"",
+   "images": []
+  },
+  {
+   "id": "n2025-03-01",
+   "date": "2025-03-01",
+   "dateLabel": "",
+   "kind": "welcome",
+   "who": "Kil-Wan Ko",
+   "title": "GEHL opens at KAIST",
+   "body": "Dr. Ko started as an assistant professor in the Department of Civil and Environmental Engineering at KAIST.",
+   "images": [
+    "/_blob/39c6c637e009cb5d0a59a36e6b866a68"
+   ]
+  },
+  {
+   "id": "b2025-01-15",
+   "date": "2025-01-15",
+   "era": "before",
+   "kind": "lablife",
+   "who": "Kil-Wan Ko",
+   "title": "Farewell party at UC Davis CGM",
+   "body": "Kil-Wan's Farewell Party at UC Davis CGM with Friends, Advisors and Staff",
+   "images": [
+    "img/news/b2025-01-15-01.jpg",
+    "img/news/b2025-01-15-02.jpg",
+    "img/news/b2025-01-15-03.jpg",
+    "img/news/b2025-01-15-04.jpg",
+    "img/news/b2025-01-15-05.jpg",
+    "img/news/b2025-01-15-06.jpg",
+    "img/news/b2025-01-15-07.jpg",
+    "img/news/b2025-01-15-08.jpg"
+   ]
+  },
+  {
+   "id": "b2024-11-28",
+   "date": "2024-11-28",
+   "era": "before",
+   "kind": "lablife",
+   "who": "Kil-Wan Ko",
+   "title": "Thanksgiving at Prof. Kayen's house",
+   "body": "Thanksgiving day at Prof. Kayen's House with His Family",
+   "images": [
+    "img/news/b2024-11-28-01.jpg",
+    "img/news/b2024-11-28-02.jpg",
+    "img/news/b2024-11-28-03.jpg"
+   ]
+  },
+  {
+   "id": "b2024-11-21",
+   "date": "2024-11-21",
+   "era": "before",
+   "kind": "talk",
+   "who": "Kil-Wan Ko",
+   "title": "UC Davis GGSS seminar",
+   "body": "UC Davis GGSS Seminar",
+   "images": [
+    "img/news/b2024-11-21-01.jpg",
+    "img/news/b2024-11-21-02.jpg",
+    "img/news/b2024-11-21-03.jpg"
+   ]
+  },
+  {
+   "id": "b2024-11-15",
+   "date": "2024-11-15",
+   "era": "before",
+   "kind": "lablife",
+   "who": "Kil-Wan Ko",
+   "title": "Birthday with UC Davis friends at CGM",
+   "body": "With UC Davis friends at CGM on my birthday (Laura, Mark, Jose Luis, David, and Hyeonjung)",
+   "images": [
+    "img/news/b2024-11-15-01.jpg"
+   ]
+  },
+  {
+   "id": "b2024-08-30",
+   "date": "2024-08-30",
+   "era": "before",
+   "kind": "event",
+   "who": "Kil-Wan Ko",
+   "title": "Dam erosion centrifuge test at UC Davis CGM",
+   "body": "Dam Erosion Centrifuge Test at UC Davis CGM (Photo with Prof. DeJong after the Test)\nDiscussion with Jose Ortiz after spinning\nMy Lovely Levee Model",
+   "images": [
+    "img/news/b2024-08-30-01.jpg",
+    "img/news/b2024-08-30-02.jpg",
+    "img/news/b2024-08-30-03.jpg"
+   ]
+  },
+  {
+   "id": "b2024-08-29",
+   "date": "2024-08-29",
+   "era": "before",
+   "kind": "event",
+   "who": "Kil-Wan Ko",
+   "title": "The first dam cracking centrifuge test at UC Davis CGM",
+   "body": "The First Dam Cracking Centrifuge Test at UC Davis CGM (Photo with Prof. DeJong before the Test)\nAfter the Centrifuge Tests with Chad, Erik, Anatoliy, Me, Dan, and Jason",
+   "images": [
+    "img/news/b2024-08-29-01.jpg",
+    "img/news/b2024-08-29-02.jpg"
+   ]
+  },
+  {
+   "id": "b2024-08-23",
+   "date": "2024-08-23",
+   "era": "before",
+   "kind": "lablife",
+   "who": "Kil-Wan Ko",
+   "title": "REU undergraduate intern's last day at CGM",
+   "body": "With REU undergraduate research intern at CGM UC Davis on their last day",
+   "images": [
+    "img/news/b2024-08-23-01.jpg"
+   ]
+  },
+  {
+   "id": "b2024-08-01",
+   "date": "2024-08-01",
+   "dateLabel": "Aug 2024",
+   "era": "before",
+   "kind": "event",
+   "who": "Kil-Wan Ko",
+   "title": "Research discussion with Prof. Kutter",
+   "body": "Research discussion with Prof. Kutter (David and Jose together)",
+   "images": [
+    "img/news/b2024-08-01-01.jpg"
+   ]
+  },
+  {
+   "id": "b2024-05-30",
+   "date": "2024-05-30",
+   "era": "before",
+   "kind": "lablife",
+   "who": "Kil-Wan Ko",
+   "title": "Prof. Ross Boulanger signing the liquefaction monograph",
+   "body": "Prof. Ross Boulanger was signing on my liquefaction monograph after the meeting for numerical modeling.",
+   "images": [
+    "img/news/b2024-05-30-01.jpg"
+   ]
+  },
+  {
+   "id": "b2024-04-02",
+   "date": "2024-04-02",
+   "era": "before",
+   "kind": "talk",
+   "who": "Kil-Wan Ko",
+   "title": "Invited talk at Southern Illinois University Carbondale",
+   "body": "After the invited talk at Southern Illinois University Carbondale",
+   "images": [
+    "img/news/b2024-04-02-01.jpg"
+   ]
+  },
+  {
+   "id": "b2023-12-09",
+   "date": "2023-12-09",
+   "era": "before",
+   "kind": "lablife",
+   "who": "Kil-Wan Ko",
+   "title": "Year-end party with GGSS UC Davis friends",
+   "body": "Year end party with GGSS UC Davis friends",
+   "images": [
+    "img/news/b2023-12-09-01.jpg"
+   ]
+  },
+  {
+   "id": "b2023-10-20",
+   "date": "2023-10-20",
+   "dateLabel": "Oct 2023",
+   "era": "before",
+   "kind": "lablife",
+   "who": "Kil-Wan Ko",
+   "title": "Farewells at UC Berkeley and USC",
+   "body": "Farewell with Yuval\nLunch with Makbule\nFarewell with UC Berkeley office friends (Jihrou, Eric, and Tianyu)\nThe last research meeting with Prof. Kayen at UC Berkeley and Prof. Nweke at USC before I joined UC Davis Geotech Group",
+   "images": [
+    "img/news/b2023-10-20-01.jpg",
+    "img/news/b2023-10-20-02.jpg",
+    "img/news/b2023-10-20-03.jpg",
+    "img/news/b2023-10-20-04.jpg",
+    "img/news/b2023-10-20-05.jpg"
+   ]
+  },
+  {
+   "id": "b2023-08-15",
+   "date": "2023-08-15",
+   "era": "before",
+   "kind": "lablife",
+   "who": "Kil-Wan Ko",
+   "title": "Group dinner with Prof. Nweke's USC group",
+   "body": "Group dinner at the Korean BBQ restaurant in LA with USC Prof. Nweke's group",
+   "images": [
+    "img/news/b2023-08-15-01.jpg"
+   ]
+  },
+  {
+   "id": "b2023-05-05",
+   "date": "2023-05-05",
+   "era": "before",
+   "kind": "event",
+   "who": "Kil-Wan Ko",
+   "title": "Geosystems Engineering Distinguished Lecture Series at UC Berkeley",
+   "body": "Geosystems Engineering Distinguished Lecture Series at UC Berkeley with Prof. Kayen, Soga, and Bray, and Korean postdoc group (Jongchan Kim, Wonjun Cha, Youngseok Jo)",
+   "images": [
+    "img/news/b2023-05-05-01.jpg",
+    "img/news/b2023-05-05-02.jpg",
+    "img/news/b2023-05-05-03.jpg"
+   ]
+  },
+  {
+   "id": "b2022-11-18",
+   "date": "2022-11-18",
+   "era": "before",
+   "kind": "talk",
+   "who": "Kil-Wan Ko",
+   "title": "Invited talk at the 6th Geotechnical Engineering Research Symposium, UC Berkeley",
+   "body": "Invited Talk in the 6th annual Geotechnical Engineering Research Symposium at UC Berkeley",
+   "images": [
+    "img/news/b2022-11-18-01.jpg"
+   ]
+  },
+  {
+   "id": "b2022-09-21",
+   "date": "2022-09-21",
+   "era": "before",
+   "kind": "award",
+   "who": "Kil-Wan Ko",
+   "title": "Bright Spark Lecture Award at ICPMG 2022",
+   "body": "Bright Spark Lecture Award during ICPMG2022",
+   "images": [
+    "img/news/b2022-09-21-01.jpg",
+    "img/news/b2022-09-21-02.jpg"
+   ]
+  },
+  {
+   "id": "b2022-08-22",
+   "date": "2022-08-22",
+   "era": "before",
+   "kind": "lablife",
+   "who": "Kil-Wan Ko",
+   "title": "Yellowstone trip with Taiwanese friends",
+   "body": "Yellow Stone trip with Taiwanese friends (Kevin, Jiyun, and Jhih-Rou)",
+   "images": [
+    "img/news/b2022-08-22-01.jpg"
+   ]
+  },
+  {
+   "id": "b2021-11-01",
+   "date": "2021-11-01",
+   "era": "before",
+   "kind": "welcome",
+   "who": "Kil-Wan Ko",
+   "title": "First day of the postdoc at UC Berkeley",
+   "body": "The first day when I started my postdoc at UC Berkeley",
+   "images": [
+    "img/news/b2021-11-01-01.jpg"
+   ]
+  },
+  {
+   "id": "nmvql2rh5gpj5",
+   "date": "2026-10-27",
+   "dateLabel": "",
+   "kind": "visit",
+   "who": "GEHL",
+   "title": "Prof. Jack Montgomery Visits KAIST GEHL",
+   "body": "We were pleased to welcome Prof. Jack Montgomery from Auburn University to KAIST.\n\nDuring his visit, Jack delivered a GeoKAIST seminar titled \"Experimental and Numerical Investigation of Concentrated Leak Erosion in Unsaturated Slopes,\" sharing his research on erosion mechanisms and failure processes in earth dams and levees.\n\nWe also had an opportunity to share our ongoing research, tour the laboratory facilities, and discuss potential future collaborations, particularly in experimental and numerical geotechnical engineering.\n\nIt was great to reconnect with Jack and exchange research ideas with our students.\n\nThank you, Jack, for visiting KAIST and sharing your research with us!",
+   "images": [
+    "/_blob/8767c2f434ab675489ba1bd5d7ff166e",
+    "/_blob/aca32761889d07b951623c9509dc5ed9",
+    "/_blob/4459ec8aae62e94b7ad60340af84ea58",
+    "/_blob/4e5d38026bd162042b5bac49bd22083a",
+    "/_blob/200a27ccda8670b4a4543323f025fbcc"
+   ]
+  },
+  {
+   "id": "nmvucgbdhhv56",
+   "date": "2026-10-28",
+   "dateLabel": "",
+   "kind": "talk",
+   "who": "Kil-Wan Ko",
+   "title": "Invited Talk at ACE Congress 2026",
+   "body": "On October 28, 2026, Prof. Ko delivered an invited talk titled “Geotechnical Centrifuge Modeling and Crack Propagation Mechanisms in Dams and Levees Caused by Fault Rupture” at ACE Congress 2026.\n\nThe presentation focused on geotechnical centrifuge modeling and fault rupture–induced crack propagation in dams and levees. It was part of the Geomechanics Session hosted by Korea University and held online under the theme “From microscale mechanisms to macroscale monitoring of geodisasters.”",
+   "images": [
+    "/_blob/8d351b269b81c451693530eba145d876"
+   ]
+  },
+  {
+   "id": "nmvupbzt9h2q0",
+   "date": "2026-10-30",
+   "dateLabel": "",
+   "kind": "event",
+   "who": "Kil-Wan Ko, Hwanwoo Seo",
+   "title": "2026 Korean Society for Railway Fall Conference",
+   "body": "Prof. Kil-Wan Ko and Dr. Hwanwoo Seo attended the 2026 Fall Conference of the Korean Society for Railway on October 30. Prof. Youngkyu Cho presented their joint work on the principles and applications of surface wave exploration, focusing on 1D and 2D shear wave velocity profiling for geotechnical assessment of railway infrastructure.",
+   "images": [
+    "/_blob/d79c81cebb988f6b76e03181c1d0bed0",
+    "/_blob/9f7c38acea714535b5cc04c7e32df8b8"
+   ]
+  }
+ ],
+ "groupPhotos": [
+  {
+   "id": "gp2026",
+   "year": 2026,
+   "date": "2026-04-02",
+   "caption": "Spring 2026. Cherry blossoms at KAIST and the lab's traditional strawberry party.",
+   "image": "/_blob/6661ce876bfad95300ff5ea5958fdfe7"
+  }
+ ],
+ "teaching": {
+  "goal": "World-best decision makers and leaders in geotechnical engineering",
+  "lead": "Courses are built on the experiential learning cycle and use every sense a student has. Each class moves from feeling to talking to thinking to doing: a concrete experience, reflection and discussion on it, a concept that explains it, and an experiment that tests it. The aim is engineers who can make decisions about seismic and natural hazard risk, not only calculate it.",
+  "cycle": [
+   {
+    "t": "Concrete experience",
+    "s": "Feeling",
+    "d": "Centrifuge tests, laboratory experiments, and earthquake damage are the starting point."
+   },
+   {
+    "t": "Observation and reflection",
+    "s": "Talking",
+    "d": "Case histories from past earthquakes are introduced and discussed in class."
+   },
+   {
+    "t": "Abstract conceptualization",
+    "s": "Thinking",
+    "d": "Recorded motions, site response, and the mechanics behind them turn the observation into a concept the student can carry to a new problem."
+   },
+   {
+    "t": "Active experimentation",
+    "s": "Doing",
+    "d": "Students test the concept in new experiments, analyses, and designs, which produces the next concrete experience and closes the loop."
+   }
+  ],
+  "figure": "/_blob/1432e90daaeb7bebb3fb8560298a6374",
+  "figureCaption": "",
+  "quote": "Learning through Experience, Growing through Discussion, and Opening the future through Innovation"
+ }
+}
