@@ -1757,6 +1757,8 @@
    "title": "Two awards at the 2026 KGS Fall Conference",
    "body": "Jinyong received the Best Oral Presentation Award for his presentation, “Arias Intensity-Based Damping Ratio Estimation and Experimental Validation,” and Gunhak received the Outstanding Poster Award for his poster, “SH-Wave Transfer Function for Topographic Amplification.”",
    "images": [
+    "/_blob/6b2e14329885b687c89f7a8f3250876b",
+    "/_blob/7b6894b5897f6fe6675f872cf381057b",
     "/_blob/33893ff42327461df7630c6702ad57e7",
     "/_blob/19b9d1a810ea151e78a4cf95246d2395"
    ]
@@ -1853,6 +1855,21 @@
     "img/news/n2026-08-25-04.jpg",
     "img/news/n2026-08-25-05.jpg",
     "img/news/n2026-08-25-06.jpg"
+   ]
+  },
+  {
+   "id": "n2026-08-18",
+   "date": "2026-08-18",
+   "dateLabel": "",
+   "kind": "event",
+   "who": "GEHL",
+   "title": "T-RAX kick-off meeting",
+   "body": "The Transformative Railway with AX Research Center (T-RAX), a 2026 InnoCORE program, held its kick-off meeting at KAIST. Prof. Hoon Sohn, the center director, gave an overview of the center. GEHL's part of the project, 2D shear-wave velocity imaging of railway subgrade using MASW, was also presented.",
+   "images": [
+    "/_blob/a3e63a4fedb466122b0c6db2eb3dc764",
+    "/_blob/7cf6b373dfff83124dc04b3bcc1233bc",
+    "/_blob/10d90f0926717cc2ac2e5f289676138f",
+    "/_blob/9257f70a1fcbacfd41494a634a3d5bb7"
    ]
   },
   {
@@ -1981,6 +1998,20 @@
     "img/news/n2026-06-08-08.jpg",
     "img/news/n2026-06-08-09.jpg",
     "img/news/n2026-06-08-10.jpg"
+   ]
+  },
+  {
+   "id": "n2026-05-29",
+   "date": "2026-05-29",
+   "dateLabel": "",
+   "kind": "event",
+   "who": "Kil-Wan Ko",
+   "title": "KRRI–KAIST InnoCORE cooperation meeting",
+   "body": "The KAIST T-RAX InnoCORE research group visited the Korea Railroad Research Institute (KRRI) for a technical exchange meeting. KRRI introduced the institute and its major research, and the two groups discussed future collaboration. Dr. Ko attended as a member of T-RAX.",
+   "images": [
+    "/_blob/2682ca7d6a8fdb679ef6025950b84e1e",
+    "/_blob/16322a1cda9e948a7474ef889c32954d",
+    "/_blob/2c013f28bda26ae64b8868a7cf449b3d"
    ]
   },
   {
