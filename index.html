@@ -2260,7 +2260,7 @@ footer li{margin:4px 0}
    "kind": "event",
    "who": "GEHL",
    "title": "37th KKHTCNN Symposium in Taipei",
-   "body": "GEHL attended the 37th KKHTCNN Symposium on Civil Engineering in Taipei, Taiwan. Hyelim presented \"Identification of Uncertainty Attribution for Liquefaction Triggering Assessment in the Pohang Region,\" Jinyong presented \"Arias Intensity-Based Cumulative Strain Energy Estimation,\" and Jaewoo presented \"Time History-Based Validation of Numerical Modeling for Dynamic Soil-Foundation-Structure Interaction.\"\n \nProf. Yu-Wei Hwang kindly gave us a lab tour and treated our whole group to a meal. Thank you, Yu-Wei! Dr. Ko also caught up with Nanda, now a professor at NUS, for the first time in a while.",
+   "body": "GEHL attended the 37th KKHTCNN Symposium on Civil Engineering in Taipei, Taiwan. Hyelim presented \"Identification of Uncertainty Attribution for Liquefaction Triggering Assessment in the Pohang Region,\" and Jinyong presented \"Arias Intensity-Based Cumulative Strain Energy Estimation.\"\n \nProf. Yu-Wei Hwang kindly gave us a lab tour and treated our whole group to a meal. Thank you, Yu-Wei! Dr. Ko also caught up with Nanda, now a professor at NUS, for the first time in a while.",
    "images": [
     "img/uploads/5cd93cdc0ad2f65984e3726e82d1eee0.jpg",
     "img/uploads/7f814457c4e3e02ea2a072ff831cfcec.jpg",
@@ -2686,7 +2686,7 @@ footer li{margin:4px 0}
    "kind": "talk",
    "who": "GEHL",
    "title": "2026 EESK Spring Conference",
-   "body": "Dr. Ko, Dr. Choi, and Jaewoo attended 2026 Spring Earthquake Engineering Society of Korea Conference. Dr. Choi presented \"Energy-Based Liquefaction Evaluation using Field Vibroseis Shaking.\"",
+   "body": "Dr. Ko and Dr. Choi attended 2026 Spring Earthquake Engineering Society of Korea Conference. Dr. Choi presented \"Energy-Based Liquefaction Evaluation using Field Vibroseis Shaking.\"",
    "images": [
     "img/news/n2026-03-19-01.jpg",
     "img/news/n2026-03-19-02.jpg"
@@ -3585,6 +3585,16 @@ footer li{margin:4px 0}
   function alumniList() {
     return DATA.people.filter(isAlumnus).map(function (p) { return { pid: p.id, name: p.name, level: p.alumniLevel || ALUMNI_LEVEL[p.group] || p.role, years: p.years || '', note: p.now || '' }; });
   }
+  // Year in the programme for Ph.D. and M.S. students ("P1", "M2"), worked out from the "since" semester on the day the page is
+  // viewed, so it moves up by itself: Spring starts in March and Fall in September ("Spring 2026" is M1 until February 2027, M2 from March 2027).
+  function yearTag(p, now) {
+    if (!p || isAlumnus(p) || (p.group !== 'phd' && p.group !== 'ms')) return '';
+    var m = /(spring|fall|autumn)\s*(\d{4})/i.exec(p.since || ''); if (!m) return '';
+    now = now || new Date();
+    var months = (now.getFullYear() - parseInt(m[2], 10)) * 12 + now.getMonth() - (/spring/i.test(m[1]) ? 2 : 8);
+    return (p.group === 'phd' ? 'P' : 'M') + (months < 0 ? 1 : Math.floor(months / 12) + 1);   // not started yet: shown as year 1
+  }
+  function pillOf(p) { var y = yearTag(p); return groupOf(p.group).pill + (y ? ' · ' + y : ''); }
   var GROUPS = [
     { id: 'pi', label: 'Principal Investigator', pill: 'Professor' },
     { id: 'postdoc', label: 'Postdoctoral Researchers', pill: 'Postdoctoral Researcher' },
@@ -3880,7 +3890,7 @@ footer li{margin:4px 0}
     html += '<div class="people">' + shown.map(function (p) {
       return '<button class="card pcard" data-person="' + attr(p.id) + '">' +
         cardPhoto(p) +
-        '<span class="rpill">' + esc(groupOf(p.group).pill) + '</span>' +
+        '<span class="rpill">' + esc(pillOf(p)) + '</span>' +
         '<span class="nm">' + esc(p.name) + (p.degree ? ', ' + esc(p.degree) : '') + '</span>' +
         (p.email ? '<span class="ml">email: ' + esc(emailText(p.email)) + '</span>' : '') +
         '<span class="in">' + ((p.interests || []).length ? 'Research Interest: ' + esc(p.interests.join(', ')) : esc(p.affiliation || p.role)) + '</span>' +
@@ -3916,7 +3926,7 @@ footer li{margin:4px 0}
     return '<div class="modal" id="person-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title"><div class="dlg">' +
       '<button class="close" data-close aria-label="Close">✕</button>' +
       '<div class="side"><img class="avatar" src="' + attr(avatarSrc(p, 'popup')) + '" alt="' + attr(p.name) + '">' + (links ? '<div class="links">' + links + '</div>' : '') + '</div>' +
-      '<div><span class="rpill">' + esc(isAlumnus(p) ? 'Alumni' : p.group === 'pi' ? 'Principal Investigator' : groupOf(p.group).pill) + '</span>' +
+      '<div><span class="rpill">' + esc(isAlumnus(p) ? 'Alumni' : p.group === 'pi' ? 'Principal Investigator' : pillOf(p)) + '</span>' +
       '<h2 id="pm-title">' + esc(p.name) + (p.degree ? ', ' + esc(p.degree) : '') + (isAlumnus(p) && p.years ? ' <span class="yrs">' + esc(p.years) + '</span>' : '') + '</h2>' +
       (isAlumnus(p)
         ? '<div class="role">' + esc(p.role) + (p.years ? ', ' + esc(p.years) : '') + (p.affiliation ? ' · ' + esc(p.affiliation) : '') + '</div>' + (p.now ? '<div class="role">Now: ' + esc(p.now) + '</div>' : '')
