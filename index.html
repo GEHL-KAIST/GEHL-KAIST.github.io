@@ -413,7 +413,7 @@ table.outline tr:last-child th,table.outline tr:last-child td{border-bottom:1px 
 .copy-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
 .copy-row .addr{font-family:var(--mono);font-size:18px;user-select:all}
 .dislist{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.dislist span{font-size:13.5px;padding:5px 10px;border:1px dashed var(--line-strong);border-radius:var(--radius);color:var(--muted)}
+.dislist span{font-size:16px;padding:6px 12px;border:1px dashed var(--line-strong);border-radius:var(--radius);color:var(--muted)}
 .ko{font-size:14px;color:var(--muted);margin-top:16px}
 
 /* Footer */
@@ -4058,7 +4058,7 @@ footer li{margin:4px 0}
     var html = pageBand('join', 'Join Us') + '<div class="wrap">';
     if (C.lead) html += '<div class="prose">' + rich(C.lead, 'lede') + '</div>';
     html += '<section class="section"><div class="section-head"><h2>Who we are looking for</h2></div><div class="values">' + (C.lookingFor || []).map(function (v) { return '<div class="value"><h3>' + esc(v.title) + '</h3><p>' + esc(v.text) + '</p></div>'; }).join('') + '</div>';
-    if (C.discourage && C.discourage.length) html += '<div class="eyebrow" style="margin-top:30px">What we discourage</div><div class="dislist">' + C.discourage.map(function (d) { return '<span>' + esc(d) + '</span>'; }).join('') + '</div>';
+    if (C.discourage && C.discourage.length) html += '<div class="eyebrow" style="margin-top:30px;font-size:14px;color:var(--brand)">What we discourage</div><div class="dislist">' + C.discourage.map(function (d) { return '<span>' + esc(d) + '</span>'; }).join('') + '</div>';
     html += '</section>';
     html += '<section class="section"><div class="section-head"><h2>Open positions</h2></div><div class="prose">' + rich(C.positions, 'lede') + '</div>' +
       '</section>';
