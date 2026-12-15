@@ -3539,6 +3539,7 @@ footer li{margin:4px 0}
   DATA.projects.forEach(function (p, i) { if (!p.id) p.id = 'prj' + (i + 1); });   // members are linked to projects by these ids
   function projectById(id) { for (var i = 0; i < DATA.projects.length; i++) if (DATA.projects[i].id === id) return DATA.projects[i]; return null; }
   function projectsOf(p) { return (p.projects || []).map(projectById).filter(Boolean); }
+  function activeProjectsOf(p) { return projectsOf(p).filter(function (x) { return x.status !== 'completed'; }); }   // member cards list only ongoing projects; the profile window lists all of them
   function piRoleLabel() { var pi = DATA.people.filter(function (p) { return p.group === 'pi'; })[0]; var last = pi ? String(pi.name).trim().split(/\s+/).pop() : ''; return last ? 'Prof. ' + last + "'s role" : 'Role'; }   // the Role column is the PI's role in the project
   function membersOf(pr) { return DATA.people.filter(function (p) { return p.status !== 'alumni' && (p.projects || []).indexOf(pr.id) >= 0; }); }
 
@@ -3927,7 +3928,7 @@ footer li{margin:4px 0}
         '<span class="nm">' + esc(p.name) + (p.degree ? ', ' + esc(p.degree) : '') + '</span>' +
         (p.email ? '<span class="ml">email: ' + esc(emailText(p.email)) + '</span>' : '') +
         '<span class="in">' + ((p.interests || []).length ? 'Research Interest: ' + esc(p.interests.join(', ')) : esc(p.affiliation || p.role)) + '</span>' +
-        (projectsOf(p).length ? '<span class="in pj">Project: ' + esc(projectsOf(p).map(function (x) { return x.short || x.title; }).join('; ')) + '</span>' : p.group === 'staff' ? '' : '<span class="in pj">Project: N/A</span>') + '</button>';
+        (activeProjectsOf(p).length ? '<span class="in pj">Project: ' + esc(activeProjectsOf(p).map(function (x) { return x.short || x.title; }).join('; ')) + '</span>' : p.group === 'staff' ? '' : '<span class="in pj">Project: N/A</span>') + '</button>';
     }).join('') + '</div>';
     var al = alumniList();
     if (al.length) {
