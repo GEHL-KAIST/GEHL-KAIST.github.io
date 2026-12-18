@@ -197,6 +197,15 @@
  },
  "projects": [
   {
+   "id": "prj8",
+   "short": "Long-period ground motion from Japan earthquakes (URP)",
+   "title": "Development of Long-Period Ground Motion Model (GMM) for the Korean Peninsula from Earthquakes in Japan – Impact of Japan Earthquake in Korea (URP)",
+   "sponsor": "KAIST",
+   "period": "2027.01 – 2027.12",
+   "role": "PI",
+   "status": "ongoing"
+  },
+  {
    "id": "prj1",
    "short": "InnoCORE – SMR disaster prevention platform",
    "title": "Development of an AX-based Intelligent Disaster Prevention Platform for Ultra-Safe SMR Construction Against Extreme External Hazards (InnoCORE)",
@@ -237,9 +246,9 @@
    "short": "Pohang liquefaction hazard (URP)",
    "title": "Probabilistic Liquefaction Hazard Assessment for Pohang Region under Future Earthquake Scenarios (URP)",
    "sponsor": "KAIST",
-   "period": "2026.01 – present",
+   "period": "2026.01 – 2026.12",
    "role": "PI",
-   "status": "ongoing"
+   "status": "completed"
   },
   {
    "id": "prj6",
@@ -600,6 +609,9 @@
    "aliases": [
     "Noh, K."
    ],
+   "projects": [
+    "prj8"
+   ],
    "links": {},
    "photo": "/_blob/905ccab9111f3028e89ab42e3f4f3016",
    "photo2": "",
@@ -632,10 +644,13 @@
    "aliases": [
     "Kim, W."
    ],
+   "projects": [],
    "links": {},
    "photo": "/_blob/b62f4621904d1085fb011d97c3e86a86",
    "photo2": "",
-   "status": "current",
+   "status": "alumni",
+   "years": "2026",
+   "now": "Department of Civil and Environmental Engineering, KAIST",
    "face": {
     "cx": 0.47,
     "cy": 0.25,
@@ -1695,6 +1710,18 @@
  },
  "news": [
   {
+   "id": "n2026-12-17",
+   "date": "2026-12-17",
+   "dateLabel": "",
+   "kind": "award",
+   "who": "Kyeongmin Noh",
+   "title": "Selected for the 2027 KAIST Long-Term URP Program - Kyeongmin Noh",
+   "body": "Kyeongmin was selected for KAIST's 2027 Long-Term Undergraduate Research Program (Creative Research) for a year-long project, \"Development of Long-Period Ground Motion Model (GMM) for the Korean Peninsula from Earthquakes in Japan – Impact of Japan Earthquake in Korea.\" Congrats, Kyeongmin!\n\nProject title in Korean: 일본 지진에 의한 한반도 지진동 예측모델 개발 - \"일본에 대지진이 발생해도 우리나라는 안전할까?\"",
+   "images": [
+    "/_blob/6b264f7ecdc69e09803d7ba176854b40"
+   ]
+  },
+  {
    "id": "n2026-12-10",
    "date": "2026-12-10",
    "dateLabel": "",
@@ -1900,7 +1927,7 @@
    "kind": "lablife",
    "who": "GEHL",
    "title": "End of the summer study program",
-   "body": "GEHL completed its seven-week summer study program! We divided into three groups, each focusing on PM4Sand, MASW, and Uncertainty Quantification. All members actively participated throughout the program and successfully achieved the goals they had set. It was a productive summer, and we are proud of our team!\n\nHere are some reflections shared by our members during the wrap-up party.\n\n서해원: 예습할 자료가 있었으면 좋았겠다\n\n이민성: 멘탈케어\n\n박혜림: 주제 수가 적었으면 좋겠다\n\n임창성: Topic이 순환되지 않고, 완전히 다른 주제를 찾아보는건 어떤지\n\n김군학: UQ진도를 잘 계획해주면 좋겠다\n\n정주연: 일정조율 (타연구실)\n\n김진용: 삼축 주제 추가/시기가 안맞으면 너무 힘들듯\n\n강재우: Traditional한 다른 주제/ 스터디 요일 다른요일로\n\n서환우: MASW만 집중했으면? 더 깊이있게 할 수 있었을 듯/ 다음 주제는 새로운주제\n\n최동형: 지오카 레벨은 어려울듯/심화팀, 베이지틱 나누는 것도 좋을듯, 실내실험 스터디",
+   "body": "GEHL completed its seven-week summer study program! We divided into three groups, each focusing on PM4Sand, MASW, and Uncertainty Quantification. All members actively participated throughout the program and successfully achieved the goals they had set. It was a productive summer, and we are proud of our team!\n\nHere are some reflections shared by our members during the wrap-up party.\n\n서해원: 예습할 자료가 있었으면 좋았겠다\n\n이민성: 멘탈케어\n\n박혜림: 주제 수가 적었으면 좋겠다\n\n임창성: Topic이 순환되지 않고, 완전히 다른 주제를 찾아보는건 어떤지\n\n김군학: UQ진도를 잘 계획해주면 좋겠다\n\n정주연: 일정조율 (타연구실)\n\n김진용: 삼축 주제 추가/시기가 안맞으면 너무 힘들듯\n\n서환우: MASW만 집중했으면? 더 깊이있게 할 수 있었을 듯/ 다음 주제는 새로운주제\n\n최동형: 지오카 레벨은 어려울듯/심화팀, 베이지틱 나누는 것도 좋을듯, 실내실험 스터디",
    "images": [
     "img/news/n2026-08-25-01.jpg",
     "img/news/n2026-08-25-02.jpg",
@@ -2980,5 +3007,29 @@
   "figure": "/_blob/1432e90daaeb7bebb3fb8560298a6374",
   "figureCaption": "",
   "quote": "Learning through Experience, Growing through Discussion, and Opening the future through Innovation"
- }
+ },
+ "yearbook": [
+  {
+   "id": "yb2026-magazine",
+   "year": 2026,
+   "label": "Magazine",
+   "title": "1g에서 생긴 일",
+   "file": "yearbook/GEHL_2026_Magazine.pdf",
+   "cover": "yearbook/GEHL_2026_Magazine.jpg",
+   "pages": 24,
+   "size": "25.2 MB",
+   "note": "in Korean"
+  },
+  {
+   "id": "yb2026-quiz",
+   "year": 2026,
+   "label": "Party Quiz",
+   "title": "연말고사",
+   "file": "yearbook/GEHL_2026_Party_Quiz.pdf",
+   "cover": "yearbook/GEHL_2026_Party_Quiz.jpg",
+   "pages": 18,
+   "size": "4.8 MB",
+   "note": "in Korean"
+  }
+ ]
 }

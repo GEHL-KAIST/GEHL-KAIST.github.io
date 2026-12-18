@@ -217,6 +217,19 @@ p.intro + p.intro{margin-top:12px}
 .filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
 .filters input{padding:7px 10px;border:1px solid var(--line-strong);border-radius:var(--radius);background:var(--surface);color:var(--fg);font:inherit;font-size:14px;min-width:0;flex:1 1 200px}
 .empty{padding:28px 0;color:var(--muted);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* Yearbook tab (News and Gallery): the year-end magazine and party quiz, one row per year */
+.yb-sub{margin-top:18px}
+.yb-year{padding:4px 0 30px}
+.yb-year + .yb-year{border-top:1px solid var(--line);padding-top:26px}
+.yb-year h2{font-family:var(--display);font-weight:700;font-size:26px;line-height:1.2;color:var(--heading);margin:0 0 16px}
+.yb-grid{display:flex;flex-wrap:wrap;gap:26px 28px;align-items:flex-start}
+.yb-card{display:grid;gap:5px;align-content:start;color:inherit;min-width:0;max-width:100%}
+.yb-card .ph{display:block;width:fit-content;max-width:100%;margin-bottom:7px;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--soft)}
+.yb-card .ph img{display:block;width:auto;height:auto;max-height:320px;max-width:100%;transition:transform .25s ease}
+a.yb-card:hover .ph img{transform:scale(1.02)}
+.yb-card .t{font-family:var(--display);font-weight:700;font-size:18px;line-height:1.35;color:var(--heading)}
+a.yb-card:hover .t{color:var(--brand)}
+.yb-card .d{font-size:13.5px;color:var(--muted)}
 
 /* Cards (Research, People, home news) */
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 1px 2px rgba(10,30,60,.04),0 10px 28px rgba(10,30,60,.06)}
@@ -737,6 +750,15 @@ footer li{margin:4px 0}
  },
  "projects": [
   {
+   "id": "prj8",
+   "short": "Long-period ground motion from Japan earthquakes (URP)",
+   "title": "Development of Long-Period Ground Motion Model (GMM) for the Korean Peninsula from Earthquakes in Japan – Impact of Japan Earthquake in Korea (URP)",
+   "sponsor": "KAIST",
+   "period": "2027.01 – 2027.12",
+   "role": "PI",
+   "status": "ongoing"
+  },
+  {
    "id": "prj1",
    "short": "InnoCORE – SMR disaster prevention platform",
    "title": "Development of an AX-based Intelligent Disaster Prevention Platform for Ultra-Safe SMR Construction Against Extreme External Hazards (InnoCORE)",
@@ -777,9 +799,9 @@ footer li{margin:4px 0}
    "short": "Pohang liquefaction hazard (URP)",
    "title": "Probabilistic Liquefaction Hazard Assessment for Pohang Region under Future Earthquake Scenarios (URP)",
    "sponsor": "KAIST",
-   "period": "2026.01 – present",
+   "period": "2026.01 – 2026.12",
    "role": "PI",
-   "status": "ongoing"
+   "status": "completed"
   },
   {
    "id": "prj6",
@@ -1140,6 +1162,9 @@ footer li{margin:4px 0}
    "aliases": [
     "Noh, K."
    ],
+   "projects": [
+    "prj8"
+   ],
    "links": {},
    "photo": "img/uploads/905ccab9111f3028e89ab42e3f4f3016.jpg",
    "photo2": "",
@@ -1172,10 +1197,13 @@ footer li{margin:4px 0}
    "aliases": [
     "Kim, W."
    ],
+   "projects": [],
    "links": {},
    "photo": "img/uploads/b62f4621904d1085fb011d97c3e86a86.jpg",
    "photo2": "",
-   "status": "current",
+   "status": "alumni",
+   "years": "2026",
+   "now": "Department of Civil and Environmental Engineering, KAIST",
    "face": {
     "cx": 0.47,
     "cy": 0.25,
@@ -2235,6 +2263,18 @@ footer li{margin:4px 0}
  },
  "news": [
   {
+   "id": "n2026-12-17",
+   "date": "2026-12-17",
+   "dateLabel": "",
+   "kind": "award",
+   "who": "Kyeongmin Noh",
+   "title": "Selected for the 2027 KAIST Long-Term URP Program - Kyeongmin Noh",
+   "body": "Kyeongmin was selected for KAIST's 2027 Long-Term Undergraduate Research Program (Creative Research) for a year-long project, \"Development of Long-Period Ground Motion Model (GMM) for the Korean Peninsula from Earthquakes in Japan – Impact of Japan Earthquake in Korea.\" Congrats, Kyeongmin!\n\nProject title in Korean: 일본 지진에 의한 한반도 지진동 예측모델 개발 - \"일본에 대지진이 발생해도 우리나라는 안전할까?\"",
+   "images": [
+    "img/uploads/6b264f7ecdc69e09803d7ba176854b40.jpg"
+   ]
+  },
+  {
    "id": "n2026-12-10",
    "date": "2026-12-10",
    "dateLabel": "",
@@ -2440,7 +2480,7 @@ footer li{margin:4px 0}
    "kind": "lablife",
    "who": "GEHL",
    "title": "End of the summer study program",
-   "body": "GEHL completed its seven-week summer study program! We divided into three groups, each focusing on PM4Sand, MASW, and Uncertainty Quantification. All members actively participated throughout the program and successfully achieved the goals they had set. It was a productive summer, and we are proud of our team!\n\nHere are some reflections shared by our members during the wrap-up party.\n\n서해원: 예습할 자료가 있었으면 좋았겠다\n\n이민성: 멘탈케어\n\n박혜림: 주제 수가 적었으면 좋겠다\n\n임창성: Topic이 순환되지 않고, 완전히 다른 주제를 찾아보는건 어떤지\n\n김군학: UQ진도를 잘 계획해주면 좋겠다\n\n정주연: 일정조율 (타연구실)\n\n김진용: 삼축 주제 추가/시기가 안맞으면 너무 힘들듯\n\n강재우: Traditional한 다른 주제/ 스터디 요일 다른요일로\n\n서환우: MASW만 집중했으면? 더 깊이있게 할 수 있었을 듯/ 다음 주제는 새로운주제\n\n최동형: 지오카 레벨은 어려울듯/심화팀, 베이지틱 나누는 것도 좋을듯, 실내실험 스터디",
+   "body": "GEHL completed its seven-week summer study program! We divided into three groups, each focusing on PM4Sand, MASW, and Uncertainty Quantification. All members actively participated throughout the program and successfully achieved the goals they had set. It was a productive summer, and we are proud of our team!\n\nHere are some reflections shared by our members during the wrap-up party.\n\n서해원: 예습할 자료가 있었으면 좋았겠다\n\n이민성: 멘탈케어\n\n박혜림: 주제 수가 적었으면 좋겠다\n\n임창성: Topic이 순환되지 않고, 완전히 다른 주제를 찾아보는건 어떤지\n\n김군학: UQ진도를 잘 계획해주면 좋겠다\n\n정주연: 일정조율 (타연구실)\n\n김진용: 삼축 주제 추가/시기가 안맞으면 너무 힘들듯\n\n서환우: MASW만 집중했으면? 더 깊이있게 할 수 있었을 듯/ 다음 주제는 새로운주제\n\n최동형: 지오카 레벨은 어려울듯/심화팀, 베이지틱 나누는 것도 좋을듯, 실내실험 스터디",
    "images": [
     "img/news/n2026-08-25-01.jpg",
     "img/news/n2026-08-25-02.jpg",
@@ -3520,7 +3560,31 @@ footer li{margin:4px 0}
   "figure": "img/uploads/1432e90daaeb7bebb3fb8560298a6374.jpg",
   "figureCaption": "",
   "quote": "Learning through Experience, Growing through Discussion, and Opening the future through Innovation"
- }
+ },
+ "yearbook": [
+  {
+   "id": "yb2026-magazine",
+   "year": 2026,
+   "label": "Magazine",
+   "title": "1g에서 생긴 일",
+   "file": "yearbook/GEHL_2026_Magazine.pdf",
+   "cover": "yearbook/GEHL_2026_Magazine.jpg",
+   "pages": 24,
+   "size": "25.2 MB",
+   "note": "in Korean"
+  },
+  {
+   "id": "yb2026-quiz",
+   "year": 2026,
+   "label": "Party Quiz",
+   "title": "연말고사",
+   "file": "yearbook/GEHL_2026_Party_Quiz.pdf",
+   "cover": "yearbook/GEHL_2026_Party_Quiz.jpg",
+   "pages": 18,
+   "size": "4.8 MB",
+   "note": "in Korean"
+  }
+ ]
 }
 </script>
 
@@ -3535,7 +3599,7 @@ footer li{margin:4px 0}
   DATA.people = DATA.people || []; DATA.alumni = DATA.alumni || []; DATA.publications = DATA.publications || [];
   migrateAlumni(DATA);
   DATA.news = DATA.news || []; DATA.projects = DATA.projects || []; DATA.courses = DATA.courses || [];
-  DATA.research = DATA.research || { areas: [] }; DATA.lab = DATA.lab || {}; DATA.culture = DATA.culture || {}; DATA.groupPhotos = DATA.groupPhotos || [];
+  DATA.research = DATA.research || { areas: [] }; DATA.lab = DATA.lab || {}; DATA.culture = DATA.culture || {}; DATA.groupPhotos = DATA.groupPhotos || []; DATA.yearbook = DATA.yearbook || [];
   DATA.projects.forEach(function (p, i) { if (!p.id) p.id = 'prj' + (i + 1); });   // members are linked to projects by these ids
   function projectById(id) { for (var i = 0; i < DATA.projects.length; i++) if (DATA.projects[i].id === id) return DATA.projects[i]; return null; }
   function projectsOf(p) { return (p.projects || []).map(projectById).filter(Boolean); }
@@ -3570,7 +3634,7 @@ footer li{margin:4px 0}
   }
   function textLines(t) { return String(t || '').split(/\n/).map(function (l) { return l.trim(); }).filter(Boolean).map(function (l) { return '<span class="line">' + esc(l) + '</span>'; }).join('<br>'); }
   function sortByDateDesc(list) { return list.slice().sort(function (a, b) { return (b.date || '').localeCompare(a.date || ''); }); }
-  function safeUrl(u) { u = String(u || '').trim(); return /^(https?:)?\/\//i.test(u) || /^\/_blob\//.test(u) || /^(img|data)\//.test(u) ? u : ''; }
+  function safeUrl(u) { u = String(u || '').trim(); return /^(https?:)?\/\//i.test(u) || /^\/_blob\//.test(u) || /^(img|data|yearbook)\//.test(u) ? u : ''; }
   function doiUrl(doi) { doi = String(doi || '').trim(); if (!doi) return ''; return /^https?:/i.test(doi) ? doi : 'https://doi.org/' + doi; }
   function hashColor(str) { var h = 0; for (var i = 0; i < str.length; i++) h = (h * 31 + str.charCodeAt(i)) >>> 0; var hues = [212, 200, 225, 195, 240, 205]; return hues[h % hues.length]; }
   function initials(name) { var p = String(name || '').trim().split(/\s+/); return (p[0] ? p[0][0] : '') + (p.length > 1 ? p[p.length - 1][0] : ''); }
@@ -3991,7 +4055,7 @@ footer li{margin:4px 0}
   function closeModal() {
     var root = document.getElementById('modal-root'); root.innerHTML = ''; document.body.style.overflow = '';
     if (/^#person-/.test(location.hash)) { try { history.replaceState(null, '', '#people'); } catch (e) { } }
-    if (/^#news-(?!\d{4}$|before$)/.test(location.hash)) { try { history.replaceState(null, '', '#news'); } catch (e) { } }
+    if (/^#news-(?!\d{4}$|before$|yearbook$)/.test(location.hash)) { try { history.replaceState(null, '', '#news'); } catch (e) { } }
   }
 
   var PUB_TYPES = [['journal', 'International Journal Papers'], ['conference', 'International Conference Proceedings'], ['kjournal', 'Journal Papers in Korean'], ['kconference', 'Conference Proceedings in Korean']];
@@ -4043,15 +4107,33 @@ footer li{margin:4px 0}
     return { list: ys, counts: eras };
   }
   function viewNews() {
-    var er = newsEras(); if (!newsState.era || er.list.indexOf(newsState.era) < 0) newsState.era = er.list[0] || null;
+    var er = newsEras(), yb = DATA.yearbook.length > 0;
+    if (!newsState.era || (er.list.indexOf(newsState.era) < 0 && !(yb && newsState.era === 'yearbook'))) newsState.era = er.list[0] || (yb ? 'yearbook' : null);
     var items = sortByDateDesc(DATA.news.filter(function (n) { var e = n.era === 'before' ? 'before' : (n.date || '').slice(0, 4); return e === newsState.era; }));
     var kinds = {}; items.forEach(function (n) { kinds[n.kind || 'news'] = (kinds[n.kind || 'news'] || 0) + 1; });
     var shown = newsState.kind === 'all' ? items : items.filter(function (n) { return (n.kind || 'news') === newsState.kind; });
     var html = pageBand('news', 'News and Gallery') + '<div class="wrap">' +
-      '<div class="tabs" role="tablist">' + er.list.map(function (e) { return '<button role="tab" data-era="' + attr(e) + '" aria-selected="' + (newsState.era === e) + '">' + (e === 'before' ? 'Before KAIST (2021–2025)' : esc(e)) + ' <span class="muted">(' + er.counts[e] + ')</span></button>'; }).join('') + '</div>' +
-      '<div class="filters"><button data-nk="all" aria-pressed="' + (newsState.kind === 'all') + '">All</button>' + Object.keys(kinds).map(function (k) { return '<button data-nk="' + attr(k) + '" aria-pressed="' + (newsState.kind === k) + '">' + kindTag(k) + ' (' + kinds[k] + ')</button>'; }).join('') + '</div>';
+      '<div class="tabs" role="tablist">' + er.list.map(function (e) { return '<button role="tab" data-era="' + attr(e) + '" aria-selected="' + (newsState.era === e) + '">' + (e === 'before' ? 'Before KAIST (2021–2025)' : esc(e)) + ' <span class="muted">(' + er.counts[e] + ')</span></button>'; }).join('') +
+      (yb ? '<button role="tab" data-era="yearbook" aria-selected="' + (newsState.era === 'yearbook') + '">Yearbook</button>' : '') + '</div>';
+    if (newsState.era === 'yearbook') return html + yearbookHtml() + '</div>';
+    html += '<div class="filters"><button data-nk="all" aria-pressed="' + (newsState.kind === 'all') + '">All</button>' + Object.keys(kinds).map(function (k) { return '<button data-nk="' + attr(k) + '" aria-pressed="' + (newsState.kind === k) + '">' + kindTag(k) + ' (' + kinds[k] + ')</button>'; }).join('') + '</div>';
     html += shown.length ? '<div class="news-grid">' + shown.map(newsCard).join('') + '</div>' : '<div class="empty">Nothing here yet.</div>';
     return html + '</div>';
+  }
+
+  // Yearbook: DATA.yearbook = [{ id, year, label, title, file (PDF under yearbook/), cover (image), pages, size, note }], newest year first.
+  function yearbookHtml() {
+    var by = {}; DATA.yearbook.forEach(function (y) { (by[y.year] = by[y.year] || []).push(y); });
+    return '<p class="page-sub yb-sub">Our year-end magazine and party quiz, one set every December. The newest year is first.</p>' +
+      Object.keys(by).sort(function (a, b) { return b - a; }).map(function (yr) {
+        return '<section class="yb-year"><h2>' + esc(yr) + '</h2><div class="yb-grid">' + by[yr].map(function (y) {
+          var f = safeUrl(y.file), c = safeUrl(y.cover);
+          var meta = [y.pages ? y.pages + ' pages' : '', f ? 'PDF' + (y.size ? ' ' + y.size : '') : '', y.note || ''].filter(Boolean).join(' · ');
+          var inner = '<span class="ph">' + (c ? '<img src="' + attr(c) + '" alt="' + attr('Cover of the GEHL ' + yr + ' ' + (y.label || 'yearbook')) + '">' : '') + '</span>' +
+            '<span class="eyebrow">' + esc(y.label || '') + '</span><span class="t">' + esc(y.title || '') + '</span><span class="d">' + esc(meta) + '</span>';
+          return f ? '<a class="yb-card" href="' + attr(f) + '" target="_blank" rel="noopener">' + inner + '</a>' : '<div class="yb-card">' + inner + '</div>';
+        }).join('') + '</div></section>';
+      }).join('');
   }
 
   function viewJoin() {
@@ -4089,7 +4171,7 @@ footer li{margin:4px 0}
   function routeFromHash() {
     var h = (location.hash || '#home').slice(1);
     if (/^person-/.test(h)) return { view: 'people', person: h.slice(7) };
-    if (/^news-/.test(h)) { var v = h.slice(5); if (/^\d{4}$/.test(v) || v === 'before') { newsState.era = v; newsState.kind = 'all'; return { view: 'news' }; } return { view: 'news', news: v }; }
+    if (/^news-/.test(h)) { var v = h.slice(5); if (/^\d{4}$/.test(v) || v === 'before' || v === 'yearbook') { newsState.era = v; newsState.kind = 'all'; return { view: 'news' }; } return { view: 'news', news: v }; }
     if (h === 'projects') return { view: 'research', scrollTo: 'projects' };
     if (PUB_TYPES.some(function (t) { return t[0] === h; })) { pubState.type = h; pubState.year = 'all'; return { view: 'publications' }; }
     return { view: VIEWS[h] ? h : 'home' };
